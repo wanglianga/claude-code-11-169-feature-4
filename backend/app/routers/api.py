@@ -136,6 +136,7 @@ def demo_accounts():
         {"username": "wh02", "role": "warehouse", "name": "李复核", "desc": "仓检争议非原经办复核"},
         {"username": "fin01", "role": "finance", "name": "钱进", "desc": "财务：退款发起/按号查询/调整付款"},
         {"username": "dp01", "role": "dispatch", "name": "赵发", "desc": "补发岗：替换件真实出库发货"},
+        {"username": "buyer", "role": "customer", "name": "买家小周", "desc": "再售披露页买家：浏览 T1-T4 退回件再售披露、按版次确认与回看"},
         {"username": "admin", "role": "admin", "name": "管理员", "desc": "演练管理：补货、调整审批、重置数据"},
     ]}
 

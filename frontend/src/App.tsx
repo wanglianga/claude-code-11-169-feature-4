@@ -12,11 +12,13 @@ import Finance from './pages/Finance'
 import Dispatch from './pages/Dispatch'
 import Drill from './pages/Drill'
 import Pending from './pages/Pending'
+import Resale from './pages/Resale'
 
 const NAV = [
   { to: '/shop', label: '商城/订单', roles: ['customer', 'admin'] },
   { to: '/apply', label: '申请售后', roles: ['customer', 'admin'] },
   { to: '/commitment', label: '承诺说明', roles: 'all' as const },
+  { to: '/resale', label: '再售披露', roles: 'all' as const },
   { to: '/my-rmas', label: '我的售后', roles: ['customer'] },
   { to: '/cs', label: '客服处理', roles: ['cs', 'admin'] },
   { to: '/warehouse', label: '仓检差异', roles: ['warehouse', 'admin'] },
@@ -30,7 +32,9 @@ function Shell() {
   const { user, logout } = useAuth()
   const nav = useNavigate()
   const loc = useLocation()
-  if (!user) return <Navigate to="/login" replace state={{ from: loc.pathname }} />
+  // 未登录访客的默认落地页是买家向的「退回件再售披露」（公开页）；
+  // 登录页 /login 仍可显式访问，登录后按角色进入工作台。
+  if (!user) return <Navigate to="/resale" replace state={{ from: loc.pathname }} />
   const items = NAV.filter((n) => n.roles === 'all' || user.role === 'admin' || (n.roles as string[]).includes(user.role))
   return (
     <div className="app-shell">
@@ -82,6 +86,8 @@ export default function App() {
   return (
     <Routes>
       <Route path="/login" element={<Login />} />
+      {/* 再售披露页对游客开放（冷开即可测量布局），不经过登录 Shell 守卫 */}
+      <Route path="/resale" element={<Resale />} />
       <Route path="/*" element={<Shell />} />
     </Routes>
   )

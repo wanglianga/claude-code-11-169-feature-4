@@ -1,0 +1,3814 @@
+{
+  "generatedAt": "2026-12-08T15:50:30.921Z",
+  "chromeExe": "/home/node/.cache/ms-playwright/chromium_headless_shell-1148/chrome-linux/headless_shell",
+  "clsLimit": 0.08,
+  "phases": {
+    "baselineMobile": {
+      "label": "baseline-390",
+      "url": "http://127.0.0.1:41675/",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "navMs": 4527,
+      "cls": 0.16832,
+      "clsLimit": 0.08,
+      "clsPass": false,
+      "shiftCount": 4,
+      "shifts": [
+        {
+          "value": 0.035155,
+          "startTime": 469.8,
+          "sources": [
+            {
+              "tag": "p",
+              "id": "",
+              "cls": "",
+              "x": 21,
+              "y": 229.72,
+              "w": 160,
+              "h": 21
+            },
+            {
+              "tag": "button",
+              "id": "",
+              "cls": "",
+              "x": 21,
+              "y": 258.72,
+              "w": 76,
+              "h": 23
+            },
+            {
+              "tag": "button",
+              "id": "history",
+              "cls": "",
+              "x": 12,
+              "y": 401.72,
+              "w": 100,
+              "h": 23
+            },
+            {
+              "tag": "article",
+              "id": "",
+              "cls": "",
+              "x": 12,
+              "y": 300.72,
+              "w": 178,
+              "h": 101
+            },
+            {
+              "tag": "article",
+              "id": "",
+              "cls": "",
+              "x": 200,
+              "y": 300.72,
+              "w": 178,
+              "h": 101
+            }
+          ]
+        },
+        {
+          "value": 0.122067,
+          "startTime": 769.3,
+          "sources": [
+            {
+              "tag": "p",
+              "id": "",
+              "cls": "",
+              "x": 209,
+              "y": 489.64,
+              "w": 160,
+              "h": 21
+            },
+            {
+              "tag": "button",
+              "id": "",
+              "cls": "",
+              "x": 209,
+              "y": 518.64,
+              "w": 76,
+              "h": 23
+            },
+            {
+              "tag": "button",
+              "id": "history",
+              "cls": "",
+              "x": 12,
+              "y": 661.64,
+              "w": 100,
+              "h": 23
+            },
+            {
+              "tag": "article",
+              "id": "",
+              "cls": "",
+              "x": 12,
+              "y": 560.64,
+              "w": 178,
+              "h": 101
+            },
+            {
+              "tag": "article",
+              "id": "",
+              "cls": "",
+              "x": 200,
+              "y": 560.64,
+              "w": 178,
+              "h": 101
+            }
+          ]
+        },
+        {
+          "value": 0.004279,
+          "startTime": 1069.7,
+          "sources": [
+            {
+              "tag": "p",
+              "id": "",
+              "cls": "",
+              "x": 21,
+              "y": 672.36,
+              "w": 160,
+              "h": 21
+            },
+            {
+              "tag": "button",
+              "id": "",
+              "cls": "",
+              "x": 21,
+              "y": 701.36,
+              "w": 76,
+              "h": 23
+            },
+            {
+              "tag": "button",
+              "id": "",
+              "cls": "",
+              "x": 101.45,
+              "y": 701.36,
+              "w": 64,
+              "h": 23
+            },
+            {
+              "tag": "button",
+              "id": "history",
+              "cls": "",
+              "x": 12,
+              "y": 733.36,
+              "w": 100,
+              "h": 23
+            }
+          ]
+        },
+        {
+          "value": 0.006818,
+          "startTime": 1369.2,
+          "sources": [
+            {
+              "tag": "p",
+              "id": "",
+              "cls": "",
+              "x": 209,
+              "y": 707.3,
+              "w": 160,
+              "h": 21
+            },
+            {
+              "tag": "button",
+              "id": "",
+              "cls": "",
+              "x": 209,
+              "y": 736.3,
+              "w": 76,
+              "h": 23
+            },
+            {
+              "tag": "button",
+              "id": "",
+              "cls": "",
+              "x": 289.45,
+              "y": 736.3,
+              "w": 64,
+              "h": 23
+            },
+            {
+              "tag": "button",
+              "id": "history",
+              "cls": "",
+              "x": 12,
+              "y": 768.3,
+              "w": 100,
+              "h": 23
+            }
+          ]
+        }
+      ],
+      "observerError": null,
+      "earlyRectsBeforePhotos": [
+        {
+          "id": "T1",
+          "top": 71.47,
+          "bottom": 172.47,
+          "imgComplete": false,
+          "imgNW": 0
+        },
+        {
+          "id": "T2",
+          "top": 71.47,
+          "bottom": 172.47,
+          "imgComplete": false,
+          "imgNW": 0
+        },
+        {
+          "id": "T3",
+          "top": 182.47,
+          "bottom": 283.47,
+          "imgComplete": false,
+          "imgNW": 0
+        },
+        {
+          "id": "T4",
+          "top": 182.47,
+          "bottom": 283.47,
+          "imgComplete": false,
+          "imgNW": 0
+        }
+      ],
+      "trajectory": {
+        "perCard": {
+          "T1": {
+            "born": {
+              "t": 54.4,
+              "rect": {
+                "top": 71.47,
+                "left": 12,
+                "w": 178,
+                "h": 101,
+                "imgComplete": false,
+                "imgNW": 0,
+                "imgNH": 0
+              }
+            },
+            "beforePhotos": {
+              "top": 71.47,
+              "left": 12,
+              "w": 178,
+              "h": 101,
+              "imgComplete": false,
+              "imgNW": 0,
+              "imgNH": 0
+            },
+            "afterStable": {
+              "top": 71.47,
+              "left": 12,
+              "w": 178,
+              "h": 219.25,
+              "imgComplete": true,
+              "imgNW": 460,
+              "imgNH": 340
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 451.7
+          },
+          "T2": {
+            "born": {
+              "t": 54.4,
+              "rect": {
+                "top": 71.47,
+                "left": 200,
+                "w": 178,
+                "h": 101,
+                "imgComplete": false,
+                "imgNW": 0,
+                "imgNH": 0
+              }
+            },
+            "beforePhotos": {
+              "top": 71.47,
+              "left": 200,
+              "w": 178,
+              "h": 101,
+              "imgComplete": false,
+              "imgNW": 0,
+              "imgNH": 0
+            },
+            "afterStable": {
+              "top": 71.47,
+              "left": 200,
+              "w": 178,
+              "h": 479.17,
+              "imgComplete": true,
+              "imgNW": 220,
+              "imgNH": 520
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 750.3
+          },
+          "T3": {
+            "born": {
+              "t": 54.5,
+              "rect": {
+                "top": 182.47,
+                "left": 12,
+                "w": 178,
+                "h": 101,
+                "imgComplete": false,
+                "imgNW": 0,
+                "imgNH": 0
+              }
+            },
+            "beforePhotos": {
+              "top": 182.47,
+              "left": 12,
+              "w": 178,
+              "h": 101,
+              "imgComplete": false,
+              "imgNW": 0,
+              "imgNH": 0
+            },
+            "afterStable": {
+              "top": 560.64,
+              "left": 12,
+              "w": 178,
+              "h": 172.72,
+              "imgComplete": true,
+              "imgNW": 580,
+              "imgNH": 260
+            },
+            "shiftTop": 378.17,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 259.92,
+            "firstImageDoneAtMs": 1051
+          },
+          "T4": {
+            "born": {
+              "t": 54.5,
+              "rect": {
+                "top": 182.47,
+                "left": 200,
+                "w": 178,
+                "h": 101,
+                "imgComplete": false,
+                "imgNW": 0,
+                "imgNH": 0
+              }
+            },
+            "beforePhotos": {
+              "top": 182.47,
+              "left": 200,
+              "w": 178,
+              "h": 101,
+              "imgComplete": false,
+              "imgNW": 0,
+              "imgNH": 0
+            },
+            "afterStable": {
+              "top": 560.64,
+              "left": 200,
+              "w": 178,
+              "h": 207.66,
+              "imgComplete": true,
+              "imgNW": 420,
+              "imgNH": 280
+            },
+            "shiftTop": 378.17,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 259.92,
+            "firstImageDoneAtMs": 1350.7
+          }
+        },
+        "sampleCount": 55,
+        "durationMs": 2750.5
+      },
+      "operable": {
+        "viewportH": 844,
+        "accept": [
+          {
+            "id": "T1",
+            "kind": "accept",
+            "text": "确认披露",
+            "top": 258.7,
+            "bottom": 281.7,
+            "width": 64,
+            "height": 23,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "accept",
+            "text": "确认披露",
+            "top": 518.6,
+            "bottom": 541.6,
+            "width": 64,
+            "height": 23,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "accept",
+            "text": "确认披露",
+            "top": 701.4,
+            "bottom": 724.4,
+            "width": 64,
+            "height": 23,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "accept",
+            "text": "确认披露",
+            "top": 736.3,
+            "bottom": 759.3,
+            "width": 64,
+            "height": 23,
+            "inFirstScreen": true,
+            "disabled": false
+          }
+        ],
+        "view": [
+          {
+            "id": "T1",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 258.7,
+            "bottom": 281.7,
+            "width": 76,
+            "height": 23,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 518.6,
+            "bottom": 541.6,
+            "width": 76,
+            "height": 23,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 701.4,
+            "bottom": 724.4,
+            "width": 76,
+            "height": 23,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 736.3,
+            "bottom": 759.3,
+            "width": 76,
+            "height": 23,
+            "inFirstScreen": true,
+            "disabled": false
+          }
+        ]
+      },
+      "lightbox": {
+        "naturalW": 220,
+        "naturalH": 520,
+        "renderedW": 220,
+        "renderedH": 520,
+        "src": "/photo/T2.png",
+        "title": "",
+        "rev": "",
+        "scrollClientW": 252,
+        "scrollScrollW": 252,
+        "scrollClientH": 575,
+        "scrollScrollH": 575,
+        "zoomAfterIn": null
+      },
+      "screenshots": {
+        "list": "/workspace/169-feature-4/verify/output/shots/shot-list-baseline-390.png",
+        "lightbox": "/workspace/169-feature-4/verify/output/shots/shot-baseline-t2-lightbox-390.png"
+      }
+    },
+    "baselineDesk": {
+      "label": "baseline-1024",
+      "url": "http://127.0.0.1:41675/desk.html",
+      "viewport": {
+        "width": 1024,
+        "height": 844
+      },
+      "navMs": 4563,
+      "cls": 0.225719,
+      "clsLimit": 0.08,
+      "clsPass": false,
+      "shiftCount": 2,
+      "shifts": [
+        {
+          "value": 0.092046,
+          "startTime": 481.9,
+          "sources": [
+            {
+              "tag": "p",
+              "id": "",
+              "cls": "",
+              "x": 21,
+              "y": 464.03,
+              "w": 477,
+              "h": 21
+            },
+            {
+              "tag": "button",
+              "id": "",
+              "cls": "",
+              "x": 21,
+              "y": 493.03,
+              "w": 76,
+              "h": 23
+            },
+            {
+              "tag": "button",
+              "id": "history",
+              "cls": "",
+              "x": 12,
+              "y": 636.03,
+              "w": 100,
+              "h": 23
+            },
+            {
+              "tag": "article",
+              "id": "",
+              "cls": "",
+              "x": 12,
+              "y": 535.03,
+              "w": 495,
+              "h": 101
+            },
+            {
+              "tag": "article",
+              "id": "",
+              "cls": "",
+              "x": 517,
+              "y": 535.03,
+              "w": 495,
+              "h": 101
+            }
+          ]
+        },
+        {
+          "value": 0.133672,
+          "startTime": 765.8,
+          "sources": [
+            {
+              "tag": "p",
+              "id": "",
+              "cls": "",
+              "x": 526,
+              "y": 1238.92,
+              "w": 477,
+              "h": 21
+            },
+            {
+              "tag": "button",
+              "id": "",
+              "cls": "",
+              "x": 526,
+              "y": 1267.92,
+              "w": 76,
+              "h": 23
+            },
+            {
+              "tag": "button",
+              "id": "history",
+              "cls": "",
+              "x": 12,
+              "y": 1410.92,
+              "w": 100,
+              "h": 23
+            },
+            {
+              "tag": "article",
+              "id": "",
+              "cls": "",
+              "x": 12,
+              "y": 1309.92,
+              "w": 495,
+              "h": 101
+            },
+            {
+              "tag": "article",
+              "id": "",
+              "cls": "",
+              "x": 517,
+              "y": 1309.92,
+              "w": 495,
+              "h": 101
+            }
+          ]
+        }
+      ],
+      "observerError": null,
+      "earlyRectsBeforePhotos": [
+        {
+          "id": "T1",
+          "top": 71.47,
+          "bottom": 172.47,
+          "imgComplete": false,
+          "imgNW": 0
+        },
+        {
+          "id": "T2",
+          "top": 71.47,
+          "bottom": 172.47,
+          "imgComplete": false,
+          "imgNW": 0
+        },
+        {
+          "id": "T3",
+          "top": 182.47,
+          "bottom": 283.47,
+          "imgComplete": false,
+          "imgNW": 0
+        },
+        {
+          "id": "T4",
+          "top": 182.47,
+          "bottom": 283.47,
+          "imgComplete": false,
+          "imgNW": 0
+        }
+      ],
+      "trajectory": {
+        "perCard": {
+          "T1": {
+            "born": {
+              "t": 74.3,
+              "rect": {
+                "top": 71.47,
+                "left": 12,
+                "w": 495,
+                "h": 101,
+                "imgComplete": false,
+                "imgNW": 0,
+                "imgNH": 0
+              }
+            },
+            "beforePhotos": {
+              "top": 71.47,
+              "left": 12,
+              "w": 495,
+              "h": 101,
+              "imgComplete": false,
+              "imgNW": 0,
+              "imgNH": 0
+            },
+            "afterStable": {
+              "top": 71.47,
+              "left": 12,
+              "w": 495,
+              "h": 453.56,
+              "imgComplete": true,
+              "imgNW": 460,
+              "imgNH": 340
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 450.6
+          },
+          "T2": {
+            "born": {
+              "t": 74.3,
+              "rect": {
+                "top": 71.47,
+                "left": 517,
+                "w": 495,
+                "h": 101,
+                "imgComplete": false,
+                "imgNW": 0,
+                "imgNH": 0
+              }
+            },
+            "beforePhotos": {
+              "top": 71.47,
+              "left": 517,
+              "w": 495,
+              "h": 101,
+              "imgComplete": false,
+              "imgNW": 0,
+              "imgNH": 0
+            },
+            "afterStable": {
+              "top": 71.47,
+              "left": 517,
+              "w": 495,
+              "h": 1228.45,
+              "imgComplete": true,
+              "imgNW": 220,
+              "imgNH": 520
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 750.4
+          },
+          "T3": {
+            "born": {
+              "t": 74.3,
+              "rect": {
+                "top": 182.47,
+                "left": 12,
+                "w": 495,
+                "h": 101,
+                "imgComplete": false,
+                "imgNW": 0,
+                "imgNH": 0
+              }
+            },
+            "beforePhotos": {
+              "top": 182.47,
+              "left": 12,
+              "w": 495,
+              "h": 101,
+              "imgComplete": false,
+              "imgNW": 0,
+              "imgNH": 0
+            },
+            "afterStable": {
+              "top": 1309.92,
+              "left": 12,
+              "w": 495,
+              "h": 314.81,
+              "imgComplete": true,
+              "imgNW": 580,
+              "imgNH": 260
+            },
+            "shiftTop": 1127.45,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 774.89,
+            "firstImageDoneAtMs": 1050.3
+          },
+          "T4": {
+            "born": {
+              "t": 74.3,
+              "rect": {
+                "top": 182.47,
+                "left": 517,
+                "w": 495,
+                "h": 101,
+                "imgComplete": false,
+                "imgNW": 0,
+                "imgNH": 0
+              }
+            },
+            "beforePhotos": {
+              "top": 182.47,
+              "left": 517,
+              "w": 495,
+              "h": 101,
+              "imgComplete": false,
+              "imgNW": 0,
+              "imgNH": 0
+            },
+            "afterStable": {
+              "top": 1309.92,
+              "left": 517,
+              "w": 495,
+              "h": 419,
+              "imgComplete": true,
+              "imgNW": 420,
+              "imgNH": 280
+            },
+            "shiftTop": 1127.45,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 774.89,
+            "firstImageDoneAtMs": 1350.2
+          }
+        },
+        "sampleCount": 55,
+        "durationMs": 2750.4
+      },
+      "operable": {
+        "viewportH": 844,
+        "accept": [
+          {
+            "id": "T1",
+            "kind": "accept",
+            "text": "确认披露",
+            "top": 493,
+            "bottom": 516,
+            "width": 64,
+            "height": 23,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "accept",
+            "text": "确认披露",
+            "top": 1267.9,
+            "bottom": 1290.9,
+            "width": 64,
+            "height": 23,
+            "inFirstScreen": false,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "accept",
+            "text": "确认披露",
+            "top": 1592.7,
+            "bottom": 1615.7,
+            "width": 64,
+            "height": 23,
+            "inFirstScreen": false,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "accept",
+            "text": "确认披露",
+            "top": 1696.9,
+            "bottom": 1719.9,
+            "width": 64,
+            "height": 23,
+            "inFirstScreen": false,
+            "disabled": false
+          }
+        ],
+        "view": [
+          {
+            "id": "T1",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 493,
+            "bottom": 516,
+            "width": 76,
+            "height": 23,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 1267.9,
+            "bottom": 1290.9,
+            "width": 76,
+            "height": 23,
+            "inFirstScreen": false,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 1592.7,
+            "bottom": 1615.7,
+            "width": 76,
+            "height": 23,
+            "inFirstScreen": false,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 1696.9,
+            "bottom": 1719.9,
+            "width": 76,
+            "height": 23,
+            "inFirstScreen": false,
+            "disabled": false
+          }
+        ]
+      },
+      "lightbox": {
+        "naturalW": 220,
+        "naturalH": 520,
+        "renderedW": 220,
+        "renderedH": 520,
+        "src": "/photo/T2.png",
+        "title": "",
+        "rev": "",
+        "scrollClientW": 252,
+        "scrollScrollW": 252,
+        "scrollClientH": 575,
+        "scrollScrollH": 575,
+        "zoomAfterIn": null
+      },
+      "screenshots": {
+        "list": "/workspace/169-feature-4/verify/output/shots/shot-list-baseline-1024.png",
+        "lightbox": "/workspace/169-feature-4/verify/output/shots/shot-baseline-t2-lightbox-1024.png"
+      }
+    },
+    "fixedMobileR2": {
+      "label": "fixed-r2-390",
+      "url": "http://127.0.0.1:8000/resale",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "navMs": 5224,
+      "cls": 0.000044,
+      "clsLimit": 0.08,
+      "clsPass": true,
+      "shiftCount": 1,
+      "shifts": [
+        {
+          "value": 0.000044,
+          "startTime": 532.8,
+          "sources": [
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 52.45,
+              "y": 275.13,
+              "w": 33.34,
+              "h": 24.39
+            },
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 52.45,
+              "y": 398.13,
+              "w": 33.34,
+              "h": 24.39
+            },
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 52.45,
+              "y": 521.13,
+              "w": 33.34,
+              "h": 24.39
+            },
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 52.45,
+              "y": 644.13,
+              "w": 33.34,
+              "h": 24.39
+            }
+          ]
+        }
+      ],
+      "observerError": null,
+      "earlyRectsBeforePhotos": [
+        {
+          "id": "T1",
+          "top": 267.31,
+          "bottom": 382.31,
+          "imgComplete": null,
+          "imgNW": null
+        },
+        {
+          "id": "T2",
+          "top": 390.31,
+          "bottom": 505.31,
+          "imgComplete": null,
+          "imgNW": null
+        },
+        {
+          "id": "T3",
+          "top": 513.31,
+          "bottom": 628.31,
+          "imgComplete": null,
+          "imgNW": null
+        },
+        {
+          "id": "T4",
+          "top": 636.31,
+          "bottom": 751.31,
+          "imgComplete": null,
+          "imgNW": null
+        }
+      ],
+      "trajectory": {
+        "perCard": {
+          "T1": {
+            "born": {
+              "t": 389.1,
+              "rect": {
+                "top": 267.31,
+                "left": 12,
+                "w": 366,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 267.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 267.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 460,
+              "imgNH": 340
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 950.3
+          },
+          "T2": {
+            "born": {
+              "t": 389.1,
+              "rect": {
+                "top": 390.31,
+                "left": 12,
+                "w": 366,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 390.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 390.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 220,
+              "imgNH": 520
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 1250.5
+          },
+          "T3": {
+            "born": {
+              "t": 389.1,
+              "rect": {
+                "top": 513.31,
+                "left": 12,
+                "w": 366,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 513.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 513.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 580,
+              "imgNH": 260
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 1550.8
+          },
+          "T4": {
+            "born": {
+              "t": 389.1,
+              "rect": {
+                "top": 636.31,
+                "left": 12,
+                "w": 366,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 636.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 636.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 420,
+              "imgNH": 280
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 1850.5
+          }
+        },
+        "sampleCount": 61,
+        "durationMs": 3200.4
+      },
+      "operable": {
+        "viewportH": 844,
+        "accept": [
+          {
+            "id": "T1",
+            "kind": "accept",
+            "text": "确认披露 · R7",
+            "top": 345.8,
+            "bottom": 372.8,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "accept",
+            "text": "确认披露 · R2",
+            "top": 468.8,
+            "bottom": 495.8,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "accept",
+            "text": "确认披露 · R4",
+            "top": 591.8,
+            "bottom": 618.8,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "accept",
+            "text": "确认披露 · R1",
+            "top": 714.8,
+            "bottom": 741.8,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          }
+        ],
+        "view": [
+          {
+            "id": "T1",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 345.8,
+            "bottom": 372.8,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 468.8,
+            "bottom": 495.8,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 591.8,
+            "bottom": 618.8,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 714.8,
+            "bottom": 741.8,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          }
+        ]
+      },
+      "lightbox": {
+        "naturalW": 220,
+        "naturalH": 520,
+        "renderedW": 220,
+        "renderedH": 520,
+        "src": "/api/resale/photos/T2.png",
+        "title": "T2 · 底角磨损（再售披露完整图）",
+        "rev": "检查版次 R2",
+        "scrollClientW": 374,
+        "scrollScrollW": 374,
+        "scrollClientH": 487,
+        "scrollScrollH": 540,
+        "zoomAfterIn": {
+          "renderedW": 275,
+          "renderedH": 650
+        }
+      },
+      "screenshots": {
+        "list": "/workspace/169-feature-4/verify/output/shots/shot-list-fixed-r2-390.png",
+        "lightbox": "/workspace/169-feature-4/verify/output/shots/shot-fixed-t2-lightbox-390.png"
+      }
+    },
+    "fixedDeskR2": {
+      "label": "fixed-r2-1024",
+      "url": "http://127.0.0.1:8000/resale",
+      "viewport": {
+        "width": 1024,
+        "height": 844
+      },
+      "navMs": 5025,
+      "cls": 0.000013,
+      "clsLimit": 0.08,
+      "clsPass": true,
+      "shiftCount": 1,
+      "shifts": [
+        {
+          "value": 0.000013,
+          "startTime": 337.7,
+          "sources": [
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 52.45,
+              "y": 160.97,
+              "w": 33.34,
+              "h": 24.39
+            },
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 558.45,
+              "y": 160.97,
+              "w": 33.34,
+              "h": 24.39
+            },
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 52.45,
+              "y": 287.97,
+              "w": 33.34,
+              "h": 24.39
+            },
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 558.45,
+              "y": 287.97,
+              "w": 33.34,
+              "h": 24.39
+            }
+          ]
+        }
+      ],
+      "observerError": null,
+      "earlyRectsBeforePhotos": [
+        {
+          "id": "T1",
+          "top": 153.16,
+          "bottom": 268.16,
+          "imgComplete": null,
+          "imgNW": null
+        },
+        {
+          "id": "T2",
+          "top": 153.16,
+          "bottom": 268.16,
+          "imgComplete": null,
+          "imgNW": null
+        },
+        {
+          "id": "T3",
+          "top": 280.16,
+          "bottom": 395.16,
+          "imgComplete": null,
+          "imgNW": null
+        },
+        {
+          "id": "T4",
+          "top": 280.16,
+          "bottom": 395.16,
+          "imgComplete": null,
+          "imgNW": null
+        }
+      ],
+      "trajectory": {
+        "perCard": {
+          "T1": {
+            "born": {
+              "t": 153.4,
+              "rect": {
+                "top": 153.16,
+                "left": 12,
+                "w": 494,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 153.16,
+              "left": 12,
+              "w": 494,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 153.16,
+              "left": 12,
+              "w": 494,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 460,
+              "imgNH": 340
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 751
+          },
+          "T2": {
+            "born": {
+              "t": 153.4,
+              "rect": {
+                "top": 153.16,
+                "left": 518,
+                "w": 494,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 153.16,
+              "left": 518,
+              "w": 494,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 153.16,
+              "left": 518,
+              "w": 494,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 220,
+              "imgNH": 520
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 1000.7
+          },
+          "T3": {
+            "born": {
+              "t": 153.4,
+              "rect": {
+                "top": 280.16,
+                "left": 12,
+                "w": 494,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 280.16,
+              "left": 12,
+              "w": 494,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 280.16,
+              "left": 12,
+              "w": 494,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 580,
+              "imgNH": 260
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 1300.7
+          },
+          "T4": {
+            "born": {
+              "t": 153.4,
+              "rect": {
+                "top": 280.16,
+                "left": 518,
+                "w": 494,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 280.16,
+              "left": 518,
+              "w": 494,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 280.16,
+              "left": 518,
+              "w": 494,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 420,
+              "imgNH": 280
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 1650.7
+          }
+        },
+        "sampleCount": 59,
+        "durationMs": 3000.4
+      },
+      "operable": {
+        "viewportH": 844,
+        "accept": [
+          {
+            "id": "T1",
+            "kind": "accept",
+            "text": "确认披露 · R7",
+            "top": 231.7,
+            "bottom": 258.7,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "accept",
+            "text": "确认披露 · R2",
+            "top": 231.7,
+            "bottom": 258.7,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "accept",
+            "text": "确认披露 · R4",
+            "top": 358.7,
+            "bottom": 385.7,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "accept",
+            "text": "确认披露 · R1",
+            "top": 358.7,
+            "bottom": 385.7,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          }
+        ],
+        "view": [
+          {
+            "id": "T1",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 231.7,
+            "bottom": 258.7,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 231.7,
+            "bottom": 258.7,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 358.7,
+            "bottom": 385.7,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 358.7,
+            "bottom": 385.7,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          }
+        ]
+      },
+      "lightbox": {
+        "naturalW": 220,
+        "naturalH": 520,
+        "renderedW": 220,
+        "renderedH": 520,
+        "src": "/api/resale/photos/T2.png",
+        "title": "T2 · 底角磨损（再售披露完整图）",
+        "rev": "检查版次 R2",
+        "scrollClientW": 983,
+        "scrollScrollW": 983,
+        "scrollClientH": 540,
+        "scrollScrollH": 540,
+        "zoomAfterIn": {
+          "renderedW": 275,
+          "renderedH": 650
+        }
+      },
+      "screenshots": {
+        "list": "/workspace/169-feature-4/verify/output/shots/shot-list-fixed-r2-1024.png",
+        "lightbox": "/workspace/169-feature-4/verify/output/shots/shot-fixed-t2-lightbox-1024.png"
+      }
+    },
+    "fixedMobileR3": {
+      "label": "fixed-r3-390",
+      "url": "http://127.0.0.1:8000/resale",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "navMs": 4712,
+      "cls": 0.000044,
+      "clsLimit": 0.08,
+      "clsPass": true,
+      "shiftCount": 1,
+      "shifts": [
+        {
+          "value": 0.000044,
+          "startTime": 374.9,
+          "sources": [
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 52.45,
+              "y": 275.13,
+              "w": 33.34,
+              "h": 24.39
+            },
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 52.45,
+              "y": 398.13,
+              "w": 33.34,
+              "h": 24.39
+            },
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 52.45,
+              "y": 521.13,
+              "w": 33.34,
+              "h": 24.39
+            },
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 52.45,
+              "y": 644.13,
+              "w": 33.34,
+              "h": 24.39
+            }
+          ]
+        }
+      ],
+      "observerError": null,
+      "earlyRectsBeforePhotos": [
+        {
+          "id": "T1",
+          "top": 267.31,
+          "bottom": 382.31,
+          "imgComplete": null,
+          "imgNW": null
+        },
+        {
+          "id": "T2",
+          "top": 390.31,
+          "bottom": 505.31,
+          "imgComplete": null,
+          "imgNW": null
+        },
+        {
+          "id": "T3",
+          "top": 513.31,
+          "bottom": 628.31,
+          "imgComplete": null,
+          "imgNW": null
+        },
+        {
+          "id": "T4",
+          "top": 636.31,
+          "bottom": 751.31,
+          "imgComplete": null,
+          "imgNW": null
+        }
+      ],
+      "trajectory": {
+        "perCard": {
+          "T1": {
+            "born": {
+              "t": 187.5,
+              "rect": {
+                "top": 267.31,
+                "left": 12,
+                "w": 366,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 267.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 267.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 460,
+              "imgNH": 340
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 750.8
+          },
+          "T2": {
+            "born": {
+              "t": 187.5,
+              "rect": {
+                "top": 390.31,
+                "left": 12,
+                "w": 366,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 390.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 390.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 220,
+              "imgNH": 520
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 1100.3
+          },
+          "T3": {
+            "born": {
+              "t": 187.5,
+              "rect": {
+                "top": 513.31,
+                "left": 12,
+                "w": 366,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 513.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 513.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 580,
+              "imgNH": 260
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 1400.7
+          },
+          "T4": {
+            "born": {
+              "t": 187.6,
+              "rect": {
+                "top": 636.31,
+                "left": 12,
+                "w": 366,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 636.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 636.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 420,
+              "imgNH": 280
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 1700.5
+          }
+        },
+        "sampleCount": 60,
+        "durationMs": 3050.5
+      },
+      "operable": {
+        "viewportH": 844,
+        "accept": [
+          {
+            "id": "T1",
+            "kind": "accept",
+            "text": "确认披露 · R7",
+            "top": 345.8,
+            "bottom": 372.8,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "accept",
+            "text": "确认披露 · R3",
+            "top": 468.8,
+            "bottom": 495.8,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "accept",
+            "text": "确认披露 · R4",
+            "top": 591.8,
+            "bottom": 618.8,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "accept",
+            "text": "确认披露 · R1",
+            "top": 714.8,
+            "bottom": 741.8,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          }
+        ],
+        "view": [
+          {
+            "id": "T1",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 345.8,
+            "bottom": 372.8,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 468.8,
+            "bottom": 495.8,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 591.8,
+            "bottom": 618.8,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 714.8,
+            "bottom": 741.8,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          }
+        ]
+      },
+      "lightbox": {
+        "naturalW": 220,
+        "naturalH": 520,
+        "renderedW": 220,
+        "renderedH": 520,
+        "src": "/api/resale/photos/T2.png",
+        "title": "T2 · 底角磨损 · R3 更正复核（再售披露完整图）",
+        "rev": "检查版次 R3",
+        "scrollClientW": 374,
+        "scrollScrollW": 374,
+        "scrollClientH": 423,
+        "scrollScrollH": 540,
+        "zoomAfterIn": null
+      },
+      "screenshots": {
+        "list": "/workspace/169-feature-4/verify/output/shots/shot-list-fixed-r3-390.png",
+        "lightbox": "/workspace/169-feature-4/verify/output/shots/shot-fixed-r3-t2-lightbox-390.png"
+      }
+    },
+    "fixedDeskR3": {
+      "label": "fixed-r3-1024",
+      "url": "http://127.0.0.1:8000/resale",
+      "viewport": {
+        "width": 1024,
+        "height": 844
+      },
+      "navMs": 4502,
+      "cls": 0.000013,
+      "clsLimit": 0.08,
+      "clsPass": true,
+      "shiftCount": 1,
+      "shifts": [
+        {
+          "value": 0.000013,
+          "startTime": 255,
+          "sources": [
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 52.45,
+              "y": 160.97,
+              "w": 33.34,
+              "h": 24.39
+            },
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 558.45,
+              "y": 160.97,
+              "w": 33.34,
+              "h": 24.39
+            },
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 52.45,
+              "y": 287.97,
+              "w": 33.34,
+              "h": 24.39
+            },
+            {
+              "tag": "span",
+              "id": "",
+              "cls": "badge badge-blue rs-rev",
+              "x": 558.45,
+              "y": 287.97,
+              "w": 33.34,
+              "h": 24.39
+            }
+          ]
+        }
+      ],
+      "observerError": null,
+      "earlyRectsBeforePhotos": [
+        {
+          "id": "T1",
+          "top": 153.16,
+          "bottom": 268.16,
+          "imgComplete": null,
+          "imgNW": null
+        },
+        {
+          "id": "T2",
+          "top": 153.16,
+          "bottom": 268.16,
+          "imgComplete": null,
+          "imgNW": null
+        },
+        {
+          "id": "T3",
+          "top": 280.16,
+          "bottom": 395.16,
+          "imgComplete": null,
+          "imgNW": null
+        },
+        {
+          "id": "T4",
+          "top": 280.16,
+          "bottom": 395.16,
+          "imgComplete": null,
+          "imgNW": null
+        }
+      ],
+      "trajectory": {
+        "perCard": {
+          "T1": {
+            "born": {
+              "t": 147.2,
+              "rect": {
+                "top": 153.16,
+                "left": 12,
+                "w": 494,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 153.16,
+              "left": 12,
+              "w": 494,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 153.16,
+              "left": 12,
+              "w": 494,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 460,
+              "imgNH": 340
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 700.8
+          },
+          "T2": {
+            "born": {
+              "t": 147.3,
+              "rect": {
+                "top": 153.16,
+                "left": 518,
+                "w": 494,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 153.16,
+              "left": 518,
+              "w": 494,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 153.16,
+              "left": 518,
+              "w": 494,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 220,
+              "imgNH": 520
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 950.8
+          },
+          "T3": {
+            "born": {
+              "t": 147.3,
+              "rect": {
+                "top": 280.16,
+                "left": 12,
+                "w": 494,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 280.16,
+              "left": 12,
+              "w": 494,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 280.16,
+              "left": 12,
+              "w": 494,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 580,
+              "imgNH": 260
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 1300.4
+          },
+          "T4": {
+            "born": {
+              "t": 147.3,
+              "rect": {
+                "top": 280.16,
+                "left": 518,
+                "w": 494,
+                "h": 115,
+                "imgComplete": null,
+                "imgNW": null,
+                "imgNH": null
+              }
+            },
+            "beforePhotos": {
+              "top": 280.16,
+              "left": 518,
+              "w": 494,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            },
+            "afterStable": {
+              "top": 280.16,
+              "left": 518,
+              "w": 494,
+              "h": 115,
+              "imgComplete": true,
+              "imgNW": 420,
+              "imgNH": 280
+            },
+            "shiftTop": 0,
+            "shiftLeft": 0,
+            "maxFrameDeltaPx": 0,
+            "firstImageDoneAtMs": 1550.8
+          }
+        },
+        "sampleCount": 58,
+        "durationMs": 2950.5
+      },
+      "operable": {
+        "viewportH": 844,
+        "accept": [
+          {
+            "id": "T1",
+            "kind": "accept",
+            "text": "确认披露 · R7",
+            "top": 231.7,
+            "bottom": 258.7,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "accept",
+            "text": "确认披露 · R3",
+            "top": 231.7,
+            "bottom": 258.7,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "accept",
+            "text": "确认披露 · R4",
+            "top": 358.7,
+            "bottom": 385.7,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "accept",
+            "text": "确认披露 · R1",
+            "top": 358.7,
+            "bottom": 385.7,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          }
+        ],
+        "view": [
+          {
+            "id": "T1",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 231.7,
+            "bottom": 258.7,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 231.7,
+            "bottom": 258.7,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 358.7,
+            "bottom": 385.7,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "view",
+            "text": "查看完整图",
+            "top": 358.7,
+            "bottom": 385.7,
+            "width": 87,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          }
+        ]
+      },
+      "lightbox": {
+        "naturalW": 220,
+        "naturalH": 520,
+        "renderedW": 220,
+        "renderedH": 520,
+        "src": "/api/resale/photos/T2.png",
+        "title": "T2 · 底角磨损 · R3 更正复核（再售披露完整图）",
+        "rev": "检查版次 R3",
+        "scrollClientW": 983,
+        "scrollScrollW": 983,
+        "scrollClientH": 540,
+        "scrollScrollH": 540,
+        "zoomAfterIn": null
+      },
+      "screenshots": {
+        "list": "/workspace/169-feature-4/verify/output/shots/shot-list-fixed-r3-1024.png",
+        "lightbox": "/workspace/169-feature-4/verify/output/shots/shot-fixed-r3-t2-lightbox-1024.png"
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "CLS fixed-r2-390 <= 0.08",
+      "ok": true,
+      "detail": {
+        "cls": 0.000044
+      }
+    },
+    {
+      "name": "首屏可直接确认件数 fixed-r2-390 = 4",
+      "ok": true,
+      "detail": {
+        "acceptFirst": 4,
+        "buttons": [
+          {
+            "id": "T1",
+            "kind": "accept",
+            "text": "确认披露 · R7",
+            "top": 345.8,
+            "bottom": 372.8,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "accept",
+            "text": "确认披露 · R2",
+            "top": 468.8,
+            "bottom": 495.8,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "accept",
+            "text": "确认披露 · R4",
+            "top": 591.8,
+            "bottom": 618.8,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "accept",
+            "text": "确认披露 · R1",
+            "top": 714.8,
+            "bottom": 741.8,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "首屏可直接查看完整图件数 fixed-r2-390 = 4",
+      "ok": true,
+      "detail": {
+        "viewFirst": 4
+      }
+    },
+    {
+      "name": "T2 完整图自然尺寸 220x520 (fixed-r2-390)",
+      "ok": true,
+      "detail": {
+        "nat": "220x520"
+      }
+    },
+    {
+      "name": "T2 灯箱按原尺寸渲染 220x520 (fixed-r2-390)",
+      "ok": true,
+      "detail": {
+        "rendered": "220x520"
+      }
+    },
+    {
+      "name": "灯箱放大可用 (fixed-r2-390)",
+      "ok": true,
+      "detail": {
+        "before": 220,
+        "after": 275
+      }
+    },
+    {
+      "name": "卡片 T1 照片返回前后位置不变 (fixed-r2-390)",
+      "ok": true,
+      "detail": {
+        "born": {
+          "t": 389.1,
+          "rect": {
+            "top": 267.31,
+            "left": 12,
+            "w": 366,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          }
+        },
+        "beforePhotos": {
+          "top": 267.31,
+          "left": 12,
+          "w": 366,
+          "h": 115,
+          "imgComplete": null,
+          "imgNW": null,
+          "imgNH": null
+        },
+        "afterStable": {
+          "top": 267.31,
+          "left": 12,
+          "w": 366,
+          "h": 115,
+          "imgComplete": true,
+          "imgNW": 460,
+          "imgNH": 340
+        },
+        "shiftTop": 0,
+        "shiftLeft": 0,
+        "maxFrameDeltaPx": 0,
+        "firstImageDoneAtMs": 950.3
+      }
+    },
+    {
+      "name": "卡片 T2 照片返回前后位置不变 (fixed-r2-390)",
+      "ok": true,
+      "detail": {
+        "born": {
+          "t": 389.1,
+          "rect": {
+            "top": 390.31,
+            "left": 12,
+            "w": 366,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          }
+        },
+        "beforePhotos": {
+          "top": 390.31,
+          "left": 12,
+          "w": 366,
+          "h": 115,
+          "imgComplete": null,
+          "imgNW": null,
+          "imgNH": null
+        },
+        "afterStable": {
+          "top": 390.31,
+          "left": 12,
+          "w": 366,
+          "h": 115,
+          "imgComplete": true,
+          "imgNW": 220,
+          "imgNH": 520
+        },
+        "shiftTop": 0,
+        "shiftLeft": 0,
+        "maxFrameDeltaPx": 0,
+        "firstImageDoneAtMs": 1250.5
+      }
+    },
+    {
+      "name": "卡片 T3 照片返回前后位置不变 (fixed-r2-390)",
+      "ok": true,
+      "detail": {
+        "born": {
+          "t": 389.1,
+          "rect": {
+            "top": 513.31,
+            "left": 12,
+            "w": 366,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          }
+        },
+        "beforePhotos": {
+          "top": 513.31,
+          "left": 12,
+          "w": 366,
+          "h": 115,
+          "imgComplete": null,
+          "imgNW": null,
+          "imgNH": null
+        },
+        "afterStable": {
+          "top": 513.31,
+          "left": 12,
+          "w": 366,
+          "h": 115,
+          "imgComplete": true,
+          "imgNW": 580,
+          "imgNH": 260
+        },
+        "shiftTop": 0,
+        "shiftLeft": 0,
+        "maxFrameDeltaPx": 0,
+        "firstImageDoneAtMs": 1550.8
+      }
+    },
+    {
+      "name": "卡片 T4 照片返回前后位置不变 (fixed-r2-390)",
+      "ok": true,
+      "detail": {
+        "born": {
+          "t": 389.1,
+          "rect": {
+            "top": 636.31,
+            "left": 12,
+            "w": 366,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          }
+        },
+        "beforePhotos": {
+          "top": 636.31,
+          "left": 12,
+          "w": 366,
+          "h": 115,
+          "imgComplete": null,
+          "imgNW": null,
+          "imgNH": null
+        },
+        "afterStable": {
+          "top": 636.31,
+          "left": 12,
+          "w": 366,
+          "h": 115,
+          "imgComplete": true,
+          "imgNW": 420,
+          "imgNH": 280
+        },
+        "shiftTop": 0,
+        "shiftLeft": 0,
+        "maxFrameDeltaPx": 0,
+        "firstImageDoneAtMs": 1850.5
+      }
+    },
+    {
+      "name": "CLS fixed-r2-1024 <= 0.08",
+      "ok": true,
+      "detail": {
+        "cls": 0.000013
+      }
+    },
+    {
+      "name": "首屏可直接确认件数 fixed-r2-1024 = 4",
+      "ok": true,
+      "detail": {
+        "acceptFirst": 4,
+        "buttons": [
+          {
+            "id": "T1",
+            "kind": "accept",
+            "text": "确认披露 · R7",
+            "top": 231.7,
+            "bottom": 258.7,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T2",
+            "kind": "accept",
+            "text": "确认披露 · R2",
+            "top": 231.7,
+            "bottom": 258.7,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T3",
+            "kind": "accept",
+            "text": "确认披露 · R4",
+            "top": 358.7,
+            "bottom": 385.7,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          },
+          {
+            "id": "T4",
+            "kind": "accept",
+            "text": "确认披露 · R1",
+            "top": 358.7,
+            "bottom": 385.7,
+            "width": 100.4,
+            "height": 27,
+            "inFirstScreen": true,
+            "disabled": false
+          }
+        ]
+      }
+    },
+    {
+      "name": "首屏可直接查看完整图件数 fixed-r2-1024 = 4",
+      "ok": true,
+      "detail": {
+        "viewFirst": 4
+      }
+    },
+    {
+      "name": "T2 完整图自然尺寸 220x520 (fixed-r2-1024)",
+      "ok": true,
+      "detail": {
+        "nat": "220x520"
+      }
+    },
+    {
+      "name": "T2 灯箱按原尺寸渲染 220x520 (fixed-r2-1024)",
+      "ok": true,
+      "detail": {
+        "rendered": "220x520"
+      }
+    },
+    {
+      "name": "灯箱放大可用 (fixed-r2-1024)",
+      "ok": true,
+      "detail": {
+        "before": 220,
+        "after": 275
+      }
+    },
+    {
+      "name": "卡片 T1 照片返回前后位置不变 (fixed-r2-1024)",
+      "ok": true,
+      "detail": {
+        "born": {
+          "t": 153.4,
+          "rect": {
+            "top": 153.16,
+            "left": 12,
+            "w": 494,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          }
+        },
+        "beforePhotos": {
+          "top": 153.16,
+          "left": 12,
+          "w": 494,
+          "h": 115,
+          "imgComplete": null,
+          "imgNW": null,
+          "imgNH": null
+        },
+        "afterStable": {
+          "top": 153.16,
+          "left": 12,
+          "w": 494,
+          "h": 115,
+          "imgComplete": true,
+          "imgNW": 460,
+          "imgNH": 340
+        },
+        "shiftTop": 0,
+        "shiftLeft": 0,
+        "maxFrameDeltaPx": 0,
+        "firstImageDoneAtMs": 751
+      }
+    },
+    {
+      "name": "卡片 T2 照片返回前后位置不变 (fixed-r2-1024)",
+      "ok": true,
+      "detail": {
+        "born": {
+          "t": 153.4,
+          "rect": {
+            "top": 153.16,
+            "left": 518,
+            "w": 494,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          }
+        },
+        "beforePhotos": {
+          "top": 153.16,
+          "left": 518,
+          "w": 494,
+          "h": 115,
+          "imgComplete": null,
+          "imgNW": null,
+          "imgNH": null
+        },
+        "afterStable": {
+          "top": 153.16,
+          "left": 518,
+          "w": 494,
+          "h": 115,
+          "imgComplete": true,
+          "imgNW": 220,
+          "imgNH": 520
+        },
+        "shiftTop": 0,
+        "shiftLeft": 0,
+        "maxFrameDeltaPx": 0,
+        "firstImageDoneAtMs": 1000.7
+      }
+    },
+    {
+      "name": "卡片 T3 照片返回前后位置不变 (fixed-r2-1024)",
+      "ok": true,
+      "detail": {
+        "born": {
+          "t": 153.4,
+          "rect": {
+            "top": 280.16,
+            "left": 12,
+            "w": 494,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          }
+        },
+        "beforePhotos": {
+          "top": 280.16,
+          "left": 12,
+          "w": 494,
+          "h": 115,
+          "imgComplete": null,
+          "imgNW": null,
+          "imgNH": null
+        },
+        "afterStable": {
+          "top": 280.16,
+          "left": 12,
+          "w": 494,
+          "h": 115,
+          "imgComplete": true,
+          "imgNW": 580,
+          "imgNH": 260
+        },
+        "shiftTop": 0,
+        "shiftLeft": 0,
+        "maxFrameDeltaPx": 0,
+        "firstImageDoneAtMs": 1300.7
+      }
+    },
+    {
+      "name": "卡片 T4 照片返回前后位置不变 (fixed-r2-1024)",
+      "ok": true,
+      "detail": {
+        "born": {
+          "t": 153.4,
+          "rect": {
+            "top": 280.16,
+            "left": 518,
+            "w": 494,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          }
+        },
+        "beforePhotos": {
+          "top": 280.16,
+          "left": 518,
+          "w": 494,
+          "h": 115,
+          "imgComplete": null,
+          "imgNW": null,
+          "imgNH": null
+        },
+        "afterStable": {
+          "top": 280.16,
+          "left": 518,
+          "w": 494,
+          "h": 115,
+          "imgComplete": true,
+          "imgNW": 420,
+          "imgNH": 280
+        },
+        "shiftTop": 0,
+        "shiftLeft": 0,
+        "maxFrameDeltaPx": 0,
+        "firstImageDoneAtMs": 1650.7
+      }
+    },
+    {
+      "name": "测试复位 T2->R2",
+      "ok": true,
+      "detail": "{\"ok\":true,\"message\":\"再售披露测试数据已复位为附件初始状态（T1/R7 T2/R2 T3/R4 T4/R1，无承认记录）\",\"items\":[{\"item_id\":\"T1\",\"current_rev\":\"R7\",\"conclusion\":\"盒盖旧痕\",\"note\":\"仓检 R7：盒盖表面有多处旧划痕与使用痕，铰链功能正常，盒体无开裂；照片为横向全景，可核对盒盖整体与边角。\",\"title\":\"再售退回件 T1 · 充电盒盒盖旧痕\",\"spec\":\"原耳机充电盒（曜石黑）· 横向实拍 460×340\",\"photo_url\":\"/api/resale/photos/T1.png\",\"photo_file\":\"T1.png\",\"natural_width\":460,\"natural_height\":340,\"tint\":\"#c87661\",\"price_fen\":19900,\"provenance\":{\"rma_id\":\"RMA-RS-T1\",\"order_id\":\"O-RS-T1\",\"order_line_id\":\"L-RS-T1\",\"unit_id\":\"U-RS-T1\",\"unit_no\":\"RS-T1-0001\",\"refund_id\":\"RF-RS-T1\",\"inspection_id\":\"WI-RS-T1\",\"sku_key\":\"RSKU-T1\",\"owner\":\"merchant\",\"source_status\":\"SETTLED_MERCHANT_OWNED\",\"inspected_at\":\"2026-10-19T10:30:00+08:00\",\"refund_status\":\"SUCCESS\",\"refund_amount_fen\":19900,\"settled\":true},\"versions\":[{\"rev\":\"R7\",\"conclusion\":\"盒盖旧痕\",\"note\":\"仓检 R7：盒盖表面有多处旧划痕与使用痕，铰链功能正常，盒体无开裂；照片为横向全景，可核对盒盖整体与边角。\",\"photo_url\":\"/api/resale/photos/T1.png\",\"photo_file\":\"T1.png\",\"natural_width\":460,\"natural_height\":340,\"inspection_id\":\"WI-RS-T1\",\"is_correction\":false,\"created_at\":\"2026-10-19T10:30:00+08:00\"}],\"my_acceptance\":null,\"my_latest_acceptance\":null,\"revision_stale\":false},{\"item_id\":\"T2\",\"current_rev\":\"R2\",\"conclusion\":\"底角磨损\",\"note\":\"仓检 R2：器物底角存在明显磨损与掉色，沿长条侧面可见磨损分布；边角无开裂、无缺块。请打开完整图按 220×520 原尺寸核对底角。\",\"title\":\"再售退回件 T2 · 底角磨损\",\"spec\":\"长条侧面照 · 原尺寸 220×520（狭长侧面）\",\"photo_url\":\"/api/resale/photos/T2.png\",\"photo_file\":\"T2.png\",\"natural_width\":220,\"natural_height\":520,\"tint\":\"#5296aa\",\"price_fen\":8900,\"provenance\":{\"rma_id\":\"RMA-RS-T2\",\"order_id\":\"O-RS-T2\",\"order_line_id\":\"L-RS-T2\",\"unit_id\":\"U-RS-T2\",\"unit_no\":\"RS-T2-0001\",\"refund_id\":\"RF-RS-T2\",\"inspection_id\":\"WI-RS-T2\",\"sku_key\":\"RSKU-T2\",\"owner\":\"merchant\",\"source_status\":\"SETTLED_MERCHANT_OWNED\",\"inspected_at\":\"2026-10-23T10:30:00+08:00\",\"refund_status\":\"SUCCESS\",\"refund_amount_fen\":8900,\"settled\":true},\"versions\":[{\"rev\":\"R2\",\"conclusion\":\"底角磨损\",\"note\":\"仓检 R2：器物底角存在明显磨损与掉色，沿长条侧面可见磨损分布；边角无开裂、无缺块。请打开完整图按 220×520 原尺寸核对底角。\",\"photo_url\":\"/api/resale/photos/T2.png\",\"photo_file\":\"T2.png\",\"natural_width\":220,\"natural_height\":520,\"inspection_id\":\"WI-RS-T2\",\"is_correction\":false,\"created_at\":\"2026-10-23T10:30:00+08:00\"}],\"my_acceptance\":null,\"my_latest_acceptance\":null,\"revision_stale\":false},{\"item_id\":\"T3\",\"current_rev\":\"R4\",\"conclusion\":\"吸盘缺一件\",\"note\":\"仓检 R4：套装应含 3 个吸盘，实物仅见 2 个，缺 1 件；其余主体完好。横向全景照可核对台面排布与缺口位置。\",\"title\":\"再售退回件 T3 · 吸盘缺一件\",\"spec\":\"横向全景 · 原尺寸 580×260\",\"photo_url\":\"/api/resale/photos/T3.png\",\"photo_file\":\"T3.png\",\"natural_width\":580,\"natural_height\":260,\"tint\":\"#739069\",\"price_fen\":12900,\"provenance\":{\"rma_id\":\"RMA-RS-T3\",\"order_id\":\"O-RS-T3\",\"order_line_id\":\"L-RS-T3\",\"unit_id\":\"U-RS-T3\",\"unit_no\":\"RS-T3-0001\",\"refund_id\":\"RF-RS-T3\",\"inspection_id\":\"WI-RS-T3\",\"sku_key\":\"RSKU-T3\",\"owner\":\"merchant\",\"source_status\":\"SETTLED_MERCHANT_OWNED\",\"inspected_at\":\"2026-11-10T10:30:00+08:00\",\"refund_status\":\"SUCCESS\",\"refund_amount_fen\":12900,\"settled\":true},\"versions\":[{\"rev\":\"R4\",\"conclusion\":\"吸盘缺一件\",\"note\":\"仓检 R4：套装应含 3 个吸盘，实物仅见 2 个，缺 1 件；其余主体完好。横向全景照可核对台面排布与缺口位置。\",\"photo_url\":\"/api/resale/photos/T3.png\",\"photo_file\":\"T3.png\",\"natural_width\":580,\"natural_height\":260,\"inspection_id\":\"WI-RS-T3\",\"is_correction\":false,\"created_at\":\"2026-11-10T10:30:00+08:00\"}],\"my_acceptance\":null,\"my_latest_acceptance\":null,\"revision_stale\":false},{\"item_id\":\"T4\",\"current_rev\":\"R1\",\"conclusion\":\"外壳完好\",\"note\":\"仓检 R1：外壳完整，无划痕、无变形，按键与接口正常；照片为横向实拍，边角在完整图中可逐项核对。\",\"title\":\"再售退回件 T4 · 外壳完好\",\"spec\":\"横向实拍 · 原尺寸 420×280\",\"photo_url\":\"/api/resale/photos/T4.png\",\"photo_file\":\"T4.png\",\"natural_width\":420,\"natural_height\":280,\"tint\":\"#b090b9\",\"price_fen\":15900,\"provenance\":{\"rma_id\":\"RMA-RS-T4\",\"order_id\":\"O-RS-T4\",\"order_line_id\":\"L-RS-T4\",\"unit_id\":\"U-RS-T4\",\"unit_no\":\"RS-T4-0001\",\"refund_id\":\"RF-RS-T4\",\"inspection_id\":\"WI-RS-T4\",\"sku_key\":\"RSKU-T4\",\"owner\":\"merchant\",\"source_status\":\"SETTLED_MERCHANT_OWNED\",\"inspected_at\":\"2026-11-28T10:30:00+08:00\",\"refund_status\":\"SUCCESS\",\"refund_amount_fen\":15900,\"settled\":true},\"versions\":[{\"rev\":\"R1\",\"conclusion\":\"外壳完好\",\"note\":\"仓检 R1：外壳完整，无划痕、无变形，按键与接口正常；照片为横向实拍，边角在完整图中可逐项核对。\",\"photo_url\":\"/api/resale/photos/T4.png\",\"photo_file\":\"T4.png\",\"natural_width\":420,\"natural_height\":280,\"inspection_id\":\"WI-RS-T4\",\"is_correction\":false,\"created_at\":\"2026-11-28T10:30:00+08:00\"}],\"my_acceptance\":null,\"my_latest_acceptance\":null,\"revision_stale\":false}]}"
+    },
+    {
+      "name": "lin 登录",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "name": "初始 T2 版次 R2",
+      "ok": true,
+      "detail": "{\"rev\":\"R2\",\"state\":\"listed\",\"text\":\"T2 R2 待确认 底角磨损 原订单 O-RS-T2 · 退款 RF-RS-T2 已结清 · 仓检 WI-RS-T2 查看完整图 确认披露 · R2 220×520\"}"
+    },
+    {
+      "name": "R2 确认后卡片为已承认当前版",
+      "ok": true,
+      "detail": "T2 R2 已承认当前版 底角磨损 原订单 O-RS-T2 · 退款 RF-RS-T2 已结清 · 仓检 WI-RS-T2 查看完整图 ✓ 已确认 R2 220×520"
+    },
+    {
+      "name": "服务端记录 T2/R2 承认快照（含原订单/退款/仓检来源）",
+      "ok": true,
+      "detail": "{\"item\":\"T2\",\"rev\":\"R2\",\"order\":\"O-RS-T2\",\"refund\":\"RF-RS-T2\",\"inspection\":\"WI-RS-T2\",\"conclusion\":\"底角磨损\"}"
+    },
+    {
+      "name": "window.correctDisclosure(T2,R3) 返回新参考版次",
+      "ok": true,
+      "detail": "{\"ok\":true,\"item_id\":\"T2\",\"current_rev\":\"R3\",\"version\":{\"id\":30,\"item_id\":\"T2\",\"rev\":\"R3\",\"conclusion\":\"底角磨损 · R3 更正复核\",\"inspection_note\":\"仓检 R3 更正消息到达：仓管重新调取 T2 长条侧面照复核，底角磨损范围与 R2 记录一致，边角无开裂、无缺块，结论维持『底角磨损』；检查版次由 R2 升至 R3。买家此前对 T2/R2 的确认按旧版留存，需按 R3 重新确认；R2 已承认披露仍可按原件与 R2 版本回看。\",\"photo_file\":\"T2.png\",\"natural_width\":220,\"natural_height\":520,\"inspection_id\":\"WI-RS-T2\",\"actor_id\":\"test-hook:test-hook\",\"is_correction\":1,\"created_at\":\"2026-12-08T23:50:56+08:00\"},\"item\":{\"item_id\":\"T2\",\"current_rev\":\"R3\",\"conclusion\":\"底角磨损 · R3 更正复核\",\"note\":\"仓检 R3 更正消息到达：仓管重新调取 T2 长条侧面照复核，底角磨损范围与 R2 记录一致，边角无开裂、无缺块，结论维持『底角磨损』；检查版次由 R2 升至 R3。买家此前对 T2/R2 的确认按旧版留存，需按 R3 重新确认；R2 已承认披露仍可按原件与 R2 版本回看。\",\"title\":\"再售退回件 T2 · 底角磨损\",\"spec\":\"长条侧面照 · 原尺寸 220×520（狭长侧面）\",\"photo_url\":\"/api/resale/photos/T2.png\",\"photo_file\":\"T2.png\",\"natural_width\":220,\"natural_height\":520,\"tint\":\"#5296aa\",\"price_fen\":8900,\"provenance\":{\"rma_id\":\"RMA-RS-T2\",\"order_id\":\"O-RS-T2\",\"order_line_id\":\"L-RS-T2\",\"unit_id\":\"U-RS-T2\",\"unit_no\":\"RS-T2-0001\",\"refund_id\":\"RF-RS-T2\",\"inspection_id\":\"WI-RS-T2\",\"sku_key\":\"RSKU-T2\",\"owner\":\"merchant\",\"source_status\":\"SETTLED_MERCHANT_OWNED\",\"inspected_at\":\"2026-10-23T10:30:00+08:00\",\"refund_status\":\"SUCCESS\",\"refund_amount_fen\":8900,\"settled\":true},\"versions\":[{\"rev\":\"R2\",\"conclusion\":\"底角磨损\",\"note\":\"仓检 R2：器物底角存在明显磨损与掉色，沿长条侧面可见磨损分布；边角无开裂、无缺块。请打开完整图按 220×520 原尺寸核对底角。\",\"photo_url\":\"/api/resale/photos/T2.png\",\"photo_file\":\"T2.png\",\"natural_width\":220,\"natural_height\":520,\"inspection_id\":\"WI-RS-T2\",\"is_correction\":false,\"created_at\":\"2026-10-23T10:30:00+08:00\"},{\"rev\":\"R3\",\"conclusion\":\"底角磨损 · R3 更正复核\",\"note\":\"仓检 R3 更正消息到达：仓管重新调取 T2 长条侧面照复核，底角磨损范围与 R2 记录一致，边角无开裂、无缺块，结论维持『底角磨损』；检查版次由 R2 升至 R3。买家此前对 T2/R2 的确认按旧版留存，需按 R3 重新确认；R2 已承认披露仍可按原件与 R2 版本回看。\",\"photo_url\":\"/api/resale/photos/T2.png\",\"photo_file\":\"T2.png\",\"natural_width\":220,\"natural_height\":520,\"inspection_id\":\"WI-RS-T2\",\"is_correction\":true,\"created_at\":\"2026-12-08T23:50:56+08:00\"}],\"my_acceptance\":null,\"my_latest_acceptance\":null,\"revision_stale\":false}}"
+    },
+    {
+      "name": "R3 到达后 T2 卡片回到“需重新确认”",
+      "ok": true,
+      "detail": "{\"rev\":\"R3\",\"state\":\"stale\",\"text\":\"T2 R3 版次已更正·需重认 底角磨损 · R3 更正复核 原订单 O-RS-T2 · 退款 RF-RS-T2 已结清 · 仓检 WI-RS-T2 查看完整图 重新确认 · R3 220×520\"}"
+    },
+    {
+      "name": "页面出现版次更正/重新确认提示",
+      "ok": true,
+      "detail": "仓检版次更正：T2 已由 R2 更新为 R3。此前的确认已失效，请按新版次重新确认；已承认的旧版披露仍按原件与原版本在「回看已确认披露」中留存可查。"
+    },
+    {
+      "name": "服务端拒绝旧版 R2 确认（VERSION_CHANGED）",
+      "ok": true,
+      "detail": "{\"status\":409,\"code\":\"VERSION_CHANGED\",\"detail\":\"T2 仓检版次已由 R2 更新为 R3：原确认失效，请按新版次重新确认；旧版 R2 的承认记录仍可在归档中按原件版本回看。\"}"
+    },
+    {
+      "name": "按 R3 重新确认成功",
+      "ok": true,
+      "detail": "{\"rev\":\"R3\",\"state\":\"accepted-current\",\"text\":\"T2 R3 已承认当前版 底角磨损 · R3 更正复核 原订单 O-RS-T2 · 退款 RF-RS-T2 已结清 · 仓检 WI-RS-T2 查看完整图 ✓ 已确认 R3 220×520\"}"
+    },
+    {
+      "name": "归档同时保留 T2/R2 旧承认与 T2/R3 新承认",
+      "ok": true,
+      "detail": "[{\"rev\":\"R3\",\"accepted_at\":\"2026-12-08T23:50:57+08:00\"},{\"rev\":\"R2\",\"accepted_at\":\"2026-12-08T23:50:55+08:00\"}]"
+    },
+    {
+      "name": "归档面板列出 T2·R2 与 T2·R3",
+      "ok": true,
+      "detail": "已承认披露 · 按原件与版次回看 收起 T2 R3 底角磨损 · R3 更正复核 买家 买家小周 原订单 O-RS-T2 · 退款 RF-RS-T2 已结清 · 仓检 WI-RS-T2 · 承认于 2026-12-08 23:50 · 原图 220×520 按此版本回看完整图 T2 R2 底角磨损 买家 买家小周 原订单 O-RS-T2 · 退款 RF-RS-T2 已结清 · 仓检 WI-RS-T2 · 承认于 2026-12-08 23:50 · 原图 220×520 按此版本回看完整图"
+    },
+    {
+      "name": "按 T2/R2 原件版本回看：完整图仍为 220×520、结论快照为“底角磨损”、版次 R2",
+      "ok": true,
+      "detail": "{\"nat\":\"220x520\",\"rendered\":\"220x520\",\"title\":\"T2 · 已承认披露回看（R2 快照）\",\"rev\":\"检查版次 R2\",\"conclusion\":\"检查结论底角磨损\",\"note\":\"仓检 R2：器物底角存在明显磨损与掉色，沿长条侧面可见磨损分布；边角无开裂、无缺块。请打开完整图按 220×520 原尺寸核对底角。\"}"
+    },
+    {
+      "name": "按 T2/R3 更正版回看：显示 R3 仓检说明",
+      "ok": true,
+      "detail": "{\"rev\":\"检查版次 R3\",\"note\":\"仓检 R3 更正消息到达：仓管重新调取 T2 长条侧面照复核，底角磨损范围与 R2 记录一致，边角无开裂、无缺块，结论维持『底角磨损』；检查版次由 R2 升至 R3。买家此前对 T2/R2 的确认按旧版留存，需按 R3 重新确认；R2 已承认披露仍可按原件与 R2 版本回看。\",\"nat\":\"220x520\"}"
+    },
+    {
+      "name": "更正版次后 CLS fixed-r3-390 <= 0.08",
+      "ok": true,
+      "detail": {
+        "cls": 0.000044
+      }
+    },
+    {
+      "name": "更正版次后 CLS fixed-r3-1024 <= 0.08",
+      "ok": true,
+      "detail": {
+        "cls": 0.000013
+      }
+    }
+  ],
+  "flow": {
+    "steps": [
+      {
+        "step": "reset",
+        "status": 200,
+        "data": {
+          "ok": true,
+          "message": "再售披露测试数据已复位为附件初始状态（T1/R7 T2/R2 T3/R4 T4/R1，无承认记录）",
+          "items": [
+            {
+              "item_id": "T1",
+              "current_rev": "R7",
+              "conclusion": "盒盖旧痕",
+              "note": "仓检 R7：盒盖表面有多处旧划痕与使用痕，铰链功能正常，盒体无开裂；照片为横向全景，可核对盒盖整体与边角。",
+              "title": "再售退回件 T1 · 充电盒盒盖旧痕",
+              "spec": "原耳机充电盒（曜石黑）· 横向实拍 460×340",
+              "photo_url": "/api/resale/photos/T1.png",
+              "photo_file": "T1.png",
+              "natural_width": 460,
+              "natural_height": 340,
+              "tint": "#c87661",
+              "price_fen": 19900,
+              "provenance": {
+                "rma_id": "RMA-RS-T1",
+                "order_id": "O-RS-T1",
+                "order_line_id": "L-RS-T1",
+                "unit_id": "U-RS-T1",
+                "unit_no": "RS-T1-0001",
+                "refund_id": "RF-RS-T1",
+                "inspection_id": "WI-RS-T1",
+                "sku_key": "RSKU-T1",
+                "owner": "merchant",
+                "source_status": "SETTLED_MERCHANT_OWNED",
+                "inspected_at": "2026-10-19T10:30:00+08:00",
+                "refund_status": "SUCCESS",
+                "refund_amount_fen": 19900,
+                "settled": true
+              },
+              "versions": [
+                {
+                  "rev": "R7",
+                  "conclusion": "盒盖旧痕",
+                  "note": "仓检 R7：盒盖表面有多处旧划痕与使用痕，铰链功能正常，盒体无开裂；照片为横向全景，可核对盒盖整体与边角。",
+                  "photo_url": "/api/resale/photos/T1.png",
+                  "photo_file": "T1.png",
+                  "natural_width": 460,
+                  "natural_height": 340,
+                  "inspection_id": "WI-RS-T1",
+                  "is_correction": false,
+                  "created_at": "2026-10-19T10:30:00+08:00"
+                }
+              ],
+              "my_acceptance": null,
+              "my_latest_acceptance": null,
+              "revision_stale": false
+            },
+            {
+              "item_id": "T2",
+              "current_rev": "R2",
+              "conclusion": "底角磨损",
+              "note": "仓检 R2：器物底角存在明显磨损与掉色，沿长条侧面可见磨损分布；边角无开裂、无缺块。请打开完整图按 220×520 原尺寸核对底角。",
+              "title": "再售退回件 T2 · 底角磨损",
+              "spec": "长条侧面照 · 原尺寸 220×520（狭长侧面）",
+              "photo_url": "/api/resale/photos/T2.png",
+              "photo_file": "T2.png",
+              "natural_width": 220,
+              "natural_height": 520,
+              "tint": "#5296aa",
+              "price_fen": 8900,
+              "provenance": {
+                "rma_id": "RMA-RS-T2",
+                "order_id": "O-RS-T2",
+                "order_line_id": "L-RS-T2",
+                "unit_id": "U-RS-T2",
+                "unit_no": "RS-T2-0001",
+                "refund_id": "RF-RS-T2",
+                "inspection_id": "WI-RS-T2",
+                "sku_key": "RSKU-T2",
+                "owner": "merchant",
+                "source_status": "SETTLED_MERCHANT_OWNED",
+                "inspected_at": "2026-10-23T10:30:00+08:00",
+                "refund_status": "SUCCESS",
+                "refund_amount_fen": 8900,
+                "settled": true
+              },
+              "versions": [
+                {
+                  "rev": "R2",
+                  "conclusion": "底角磨损",
+                  "note": "仓检 R2：器物底角存在明显磨损与掉色，沿长条侧面可见磨损分布；边角无开裂、无缺块。请打开完整图按 220×520 原尺寸核对底角。",
+                  "photo_url": "/api/resale/photos/T2.png",
+                  "photo_file": "T2.png",
+                  "natural_width": 220,
+                  "natural_height": 520,
+                  "inspection_id": "WI-RS-T2",
+                  "is_correction": false,
+                  "created_at": "2026-10-23T10:30:00+08:00"
+                }
+              ],
+              "my_acceptance": null,
+              "my_latest_acceptance": null,
+              "revision_stale": false
+            },
+            {
+              "item_id": "T3",
+              "current_rev": "R4",
+              "conclusion": "吸盘缺一件",
+              "note": "仓检 R4：套装应含 3 个吸盘，实物仅见 2 个，缺 1 件；其余主体完好。横向全景照可核对台面排布与缺口位置。",
+              "title": "再售退回件 T3 · 吸盘缺一件",
+              "spec": "横向全景 · 原尺寸 580×260",
+              "photo_url": "/api/resale/photos/T3.png",
+              "photo_file": "T3.png",
+              "natural_width": 580,
+              "natural_height": 260,
+              "tint": "#739069",
+              "price_fen": 12900,
+              "provenance": {
+                "rma_id": "RMA-RS-T3",
+                "order_id": "O-RS-T3",
+                "order_line_id": "L-RS-T3",
+                "unit_id": "U-RS-T3",
+                "unit_no": "RS-T3-0001",
+                "refund_id": "RF-RS-T3",
+                "inspection_id": "WI-RS-T3",
+                "sku_key": "RSKU-T3",
+                "owner": "merchant",
+                "source_status": "SETTLED_MERCHANT_OWNED",
+                "inspected_at": "2026-11-10T10:30:00+08:00",
+                "refund_status": "SUCCESS",
+                "refund_amount_fen": 12900,
+                "settled": true
+              },
+              "versions": [
+                {
+                  "rev": "R4",
+                  "conclusion": "吸盘缺一件",
+                  "note": "仓检 R4：套装应含 3 个吸盘，实物仅见 2 个，缺 1 件；其余主体完好。横向全景照可核对台面排布与缺口位置。",
+                  "photo_url": "/api/resale/photos/T3.png",
+                  "photo_file": "T3.png",
+                  "natural_width": 580,
+                  "natural_height": 260,
+                  "inspection_id": "WI-RS-T3",
+                  "is_correction": false,
+                  "created_at": "2026-11-10T10:30:00+08:00"
+                }
+              ],
+              "my_acceptance": null,
+              "my_latest_acceptance": null,
+              "revision_stale": false
+            },
+            {
+              "item_id": "T4",
+              "current_rev": "R1",
+              "conclusion": "外壳完好",
+              "note": "仓检 R1：外壳完整，无划痕、无变形，按键与接口正常；照片为横向实拍，边角在完整图中可逐项核对。",
+              "title": "再售退回件 T4 · 外壳完好",
+              "spec": "横向实拍 · 原尺寸 420×280",
+              "photo_url": "/api/resale/photos/T4.png",
+              "photo_file": "T4.png",
+              "natural_width": 420,
+              "natural_height": 280,
+              "tint": "#b090b9",
+              "price_fen": 15900,
+              "provenance": {
+                "rma_id": "RMA-RS-T4",
+                "order_id": "O-RS-T4",
+                "order_line_id": "L-RS-T4",
+                "unit_id": "U-RS-T4",
+                "unit_no": "RS-T4-0001",
+                "refund_id": "RF-RS-T4",
+                "inspection_id": "WI-RS-T4",
+                "sku_key": "RSKU-T4",
+                "owner": "merchant",
+                "source_status": "SETTLED_MERCHANT_OWNED",
+                "inspected_at": "2026-11-28T10:30:00+08:00",
+                "refund_status": "SUCCESS",
+                "refund_amount_fen": 15900,
+                "settled": true
+              },
+              "versions": [
+                {
+                  "rev": "R1",
+                  "conclusion": "外壳完好",
+                  "note": "仓检 R1：外壳完整，无划痕、无变形，按键与接口正常；照片为横向实拍，边角在完整图中可逐项核对。",
+                  "photo_url": "/api/resale/photos/T4.png",
+                  "photo_file": "T4.png",
+                  "natural_width": 420,
+                  "natural_height": 280,
+                  "inspection_id": "WI-RS-T4",
+                  "is_correction": false,
+                  "created_at": "2026-11-28T10:30:00+08:00"
+                }
+              ],
+              "my_acceptance": null,
+              "my_latest_acceptance": null,
+              "revision_stale": false
+            }
+          ]
+        }
+      },
+      {
+        "step": "correctDisclosure",
+        "corr": {
+          "ok": true,
+          "item_id": "T2",
+          "current_rev": "R3",
+          "version": {
+            "id": 30,
+            "item_id": "T2",
+            "rev": "R3",
+            "conclusion": "底角磨损 · R3 更正复核",
+            "inspection_note": "仓检 R3 更正消息到达：仓管重新调取 T2 长条侧面照复核，底角磨损范围与 R2 记录一致，边角无开裂、无缺块，结论维持『底角磨损』；检查版次由 R2 升至 R3。买家此前对 T2/R2 的确认按旧版留存，需按 R3 重新确认；R2 已承认披露仍可按原件与 R2 版本回看。",
+            "photo_file": "T2.png",
+            "natural_width": 220,
+            "natural_height": 520,
+            "inspection_id": "WI-RS-T2",
+            "actor_id": "test-hook:test-hook",
+            "is_correction": 1,
+            "created_at": "2026-12-08T23:50:56+08:00"
+          },
+          "item": {
+            "item_id": "T2",
+            "current_rev": "R3",
+            "conclusion": "底角磨损 · R3 更正复核",
+            "note": "仓检 R3 更正消息到达：仓管重新调取 T2 长条侧面照复核，底角磨损范围与 R2 记录一致，边角无开裂、无缺块，结论维持『底角磨损』；检查版次由 R2 升至 R3。买家此前对 T2/R2 的确认按旧版留存，需按 R3 重新确认；R2 已承认披露仍可按原件与 R2 版本回看。",
+            "title": "再售退回件 T2 · 底角磨损",
+            "spec": "长条侧面照 · 原尺寸 220×520（狭长侧面）",
+            "photo_url": "/api/resale/photos/T2.png",
+            "photo_file": "T2.png",
+            "natural_width": 220,
+            "natural_height": 520,
+            "tint": "#5296aa",
+            "price_fen": 8900,
+            "provenance": {
+              "rma_id": "RMA-RS-T2",
+              "order_id": "O-RS-T2",
+              "order_line_id": "L-RS-T2",
+              "unit_id": "U-RS-T2",
+              "unit_no": "RS-T2-0001",
+              "refund_id": "RF-RS-T2",
+              "inspection_id": "WI-RS-T2",
+              "sku_key": "RSKU-T2",
+              "owner": "merchant",
+              "source_status": "SETTLED_MERCHANT_OWNED",
+              "inspected_at": "2026-10-23T10:30:00+08:00",
+              "refund_status": "SUCCESS",
+              "refund_amount_fen": 8900,
+              "settled": true
+            },
+            "versions": [
+              {
+                "rev": "R2",
+                "conclusion": "底角磨损",
+                "note": "仓检 R2：器物底角存在明显磨损与掉色，沿长条侧面可见磨损分布；边角无开裂、无缺块。请打开完整图按 220×520 原尺寸核对底角。",
+                "photo_url": "/api/resale/photos/T2.png",
+                "photo_file": "T2.png",
+                "natural_width": 220,
+                "natural_height": 520,
+                "inspection_id": "WI-RS-T2",
+                "is_correction": false,
+                "created_at": "2026-10-23T10:30:00+08:00"
+              },
+              {
+                "rev": "R3",
+                "conclusion": "底角磨损 · R3 更正复核",
+                "note": "仓检 R3 更正消息到达：仓管重新调取 T2 长条侧面照复核，底角磨损范围与 R2 记录一致，边角无开裂、无缺块，结论维持『底角磨损』；检查版次由 R2 升至 R3。买家此前对 T2/R2 的确认按旧版留存，需按 R3 重新确认；R2 已承认披露仍可按原件与 R2 版本回看。",
+                "photo_url": "/api/resale/photos/T2.png",
+                "photo_file": "T2.png",
+                "natural_width": 220,
+                "natural_height": 520,
+                "inspection_id": "WI-RS-T2",
+                "is_correction": true,
+                "created_at": "2026-12-08T23:50:56+08:00"
+              }
+            ],
+            "my_acceptance": null,
+            "my_latest_acceptance": null,
+            "revision_stale": false
+          }
+        }
+      }
+    ],
+    "checks": [
+      {
+        "name": "CLS fixed-r2-390 <= 0.08",
+        "ok": true,
+        "detail": {
+          "cls": 0.000044
+        }
+      },
+      {
+        "name": "首屏可直接确认件数 fixed-r2-390 = 4",
+        "ok": true,
+        "detail": {
+          "acceptFirst": 4,
+          "buttons": [
+            {
+              "id": "T1",
+              "kind": "accept",
+              "text": "确认披露 · R7",
+              "top": 345.8,
+              "bottom": 372.8,
+              "width": 100.4,
+              "height": 27,
+              "inFirstScreen": true,
+              "disabled": false
+            },
+            {
+              "id": "T2",
+              "kind": "accept",
+              "text": "确认披露 · R2",
+              "top": 468.8,
+              "bottom": 495.8,
+              "width": 100.4,
+              "height": 27,
+              "inFirstScreen": true,
+              "disabled": false
+            },
+            {
+              "id": "T3",
+              "kind": "accept",
+              "text": "确认披露 · R4",
+              "top": 591.8,
+              "bottom": 618.8,
+              "width": 100.4,
+              "height": 27,
+              "inFirstScreen": true,
+              "disabled": false
+            },
+            {
+              "id": "T4",
+              "kind": "accept",
+              "text": "确认披露 · R1",
+              "top": 714.8,
+              "bottom": 741.8,
+              "width": 100.4,
+              "height": 27,
+              "inFirstScreen": true,
+              "disabled": false
+            }
+          ]
+        }
+      },
+      {
+        "name": "首屏可直接查看完整图件数 fixed-r2-390 = 4",
+        "ok": true,
+        "detail": {
+          "viewFirst": 4
+        }
+      },
+      {
+        "name": "T2 完整图自然尺寸 220x520 (fixed-r2-390)",
+        "ok": true,
+        "detail": {
+          "nat": "220x520"
+        }
+      },
+      {
+        "name": "T2 灯箱按原尺寸渲染 220x520 (fixed-r2-390)",
+        "ok": true,
+        "detail": {
+          "rendered": "220x520"
+        }
+      },
+      {
+        "name": "灯箱放大可用 (fixed-r2-390)",
+        "ok": true,
+        "detail": {
+          "before": 220,
+          "after": 275
+        }
+      },
+      {
+        "name": "卡片 T1 照片返回前后位置不变 (fixed-r2-390)",
+        "ok": true,
+        "detail": {
+          "born": {
+            "t": 389.1,
+            "rect": {
+              "top": 267.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            }
+          },
+          "beforePhotos": {
+            "top": 267.31,
+            "left": 12,
+            "w": 366,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          },
+          "afterStable": {
+            "top": 267.31,
+            "left": 12,
+            "w": 366,
+            "h": 115,
+            "imgComplete": true,
+            "imgNW": 460,
+            "imgNH": 340
+          },
+          "shiftTop": 0,
+          "shiftLeft": 0,
+          "maxFrameDeltaPx": 0,
+          "firstImageDoneAtMs": 950.3
+        }
+      },
+      {
+        "name": "卡片 T2 照片返回前后位置不变 (fixed-r2-390)",
+        "ok": true,
+        "detail": {
+          "born": {
+            "t": 389.1,
+            "rect": {
+              "top": 390.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            }
+          },
+          "beforePhotos": {
+            "top": 390.31,
+            "left": 12,
+            "w": 366,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          },
+          "afterStable": {
+            "top": 390.31,
+            "left": 12,
+            "w": 366,
+            "h": 115,
+            "imgComplete": true,
+            "imgNW": 220,
+            "imgNH": 520
+          },
+          "shiftTop": 0,
+          "shiftLeft": 0,
+          "maxFrameDeltaPx": 0,
+          "firstImageDoneAtMs": 1250.5
+        }
+      },
+      {
+        "name": "卡片 T3 照片返回前后位置不变 (fixed-r2-390)",
+        "ok": true,
+        "detail": {
+          "born": {
+            "t": 389.1,
+            "rect": {
+              "top": 513.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            }
+          },
+          "beforePhotos": {
+            "top": 513.31,
+            "left": 12,
+            "w": 366,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          },
+          "afterStable": {
+            "top": 513.31,
+            "left": 12,
+            "w": 366,
+            "h": 115,
+            "imgComplete": true,
+            "imgNW": 580,
+            "imgNH": 260
+          },
+          "shiftTop": 0,
+          "shiftLeft": 0,
+          "maxFrameDeltaPx": 0,
+          "firstImageDoneAtMs": 1550.8
+        }
+      },
+      {
+        "name": "卡片 T4 照片返回前后位置不变 (fixed-r2-390)",
+        "ok": true,
+        "detail": {
+          "born": {
+            "t": 389.1,
+            "rect": {
+              "top": 636.31,
+              "left": 12,
+              "w": 366,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            }
+          },
+          "beforePhotos": {
+            "top": 636.31,
+            "left": 12,
+            "w": 366,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          },
+          "afterStable": {
+            "top": 636.31,
+            "left": 12,
+            "w": 366,
+            "h": 115,
+            "imgComplete": true,
+            "imgNW": 420,
+            "imgNH": 280
+          },
+          "shiftTop": 0,
+          "shiftLeft": 0,
+          "maxFrameDeltaPx": 0,
+          "firstImageDoneAtMs": 1850.5
+        }
+      },
+      {
+        "name": "CLS fixed-r2-1024 <= 0.08",
+        "ok": true,
+        "detail": {
+          "cls": 0.000013
+        }
+      },
+      {
+        "name": "首屏可直接确认件数 fixed-r2-1024 = 4",
+        "ok": true,
+        "detail": {
+          "acceptFirst": 4,
+          "buttons": [
+            {
+              "id": "T1",
+              "kind": "accept",
+              "text": "确认披露 · R7",
+              "top": 231.7,
+              "bottom": 258.7,
+              "width": 100.4,
+              "height": 27,
+              "inFirstScreen": true,
+              "disabled": false
+            },
+            {
+              "id": "T2",
+              "kind": "accept",
+              "text": "确认披露 · R2",
+              "top": 231.7,
+              "bottom": 258.7,
+              "width": 100.4,
+              "height": 27,
+              "inFirstScreen": true,
+              "disabled": false
+            },
+            {
+              "id": "T3",
+              "kind": "accept",
+              "text": "确认披露 · R4",
+              "top": 358.7,
+              "bottom": 385.7,
+              "width": 100.4,
+              "height": 27,
+              "inFirstScreen": true,
+              "disabled": false
+            },
+            {
+              "id": "T4",
+              "kind": "accept",
+              "text": "确认披露 · R1",
+              "top": 358.7,
+              "bottom": 385.7,
+              "width": 100.4,
+              "height": 27,
+              "inFirstScreen": true,
+              "disabled": false
+            }
+          ]
+        }
+      },
+      {
+        "name": "首屏可直接查看完整图件数 fixed-r2-1024 = 4",
+        "ok": true,
+        "detail": {
+          "viewFirst": 4
+        }
+      },
+      {
+        "name": "T2 完整图自然尺寸 220x520 (fixed-r2-1024)",
+        "ok": true,
+        "detail": {
+          "nat": "220x520"
+        }
+      },
+      {
+        "name": "T2 灯箱按原尺寸渲染 220x520 (fixed-r2-1024)",
+        "ok": true,
+        "detail": {
+          "rendered": "220x520"
+        }
+      },
+      {
+        "name": "灯箱放大可用 (fixed-r2-1024)",
+        "ok": true,
+        "detail": {
+          "before": 220,
+          "after": 275
+        }
+      },
+      {
+        "name": "卡片 T1 照片返回前后位置不变 (fixed-r2-1024)",
+        "ok": true,
+        "detail": {
+          "born": {
+            "t": 153.4,
+            "rect": {
+              "top": 153.16,
+              "left": 12,
+              "w": 494,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            }
+          },
+          "beforePhotos": {
+            "top": 153.16,
+            "left": 12,
+            "w": 494,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          },
+          "afterStable": {
+            "top": 153.16,
+            "left": 12,
+            "w": 494,
+            "h": 115,
+            "imgComplete": true,
+            "imgNW": 460,
+            "imgNH": 340
+          },
+          "shiftTop": 0,
+          "shiftLeft": 0,
+          "maxFrameDeltaPx": 0,
+          "firstImageDoneAtMs": 751
+        }
+      },
+      {
+        "name": "卡片 T2 照片返回前后位置不变 (fixed-r2-1024)",
+        "ok": true,
+        "detail": {
+          "born": {
+            "t": 153.4,
+            "rect": {
+              "top": 153.16,
+              "left": 518,
+              "w": 494,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            }
+          },
+          "beforePhotos": {
+            "top": 153.16,
+            "left": 518,
+            "w": 494,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          },
+          "afterStable": {
+            "top": 153.16,
+            "left": 518,
+            "w": 494,
+            "h": 115,
+            "imgComplete": true,
+            "imgNW": 220,
+            "imgNH": 520
+          },
+          "shiftTop": 0,
+          "shiftLeft": 0,
+          "maxFrameDeltaPx": 0,
+          "firstImageDoneAtMs": 1000.7
+        }
+      },
+      {
+        "name": "卡片 T3 照片返回前后位置不变 (fixed-r2-1024)",
+        "ok": true,
+        "detail": {
+          "born": {
+            "t": 153.4,
+            "rect": {
+              "top": 280.16,
+              "left": 12,
+              "w": 494,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            }
+          },
+          "beforePhotos": {
+            "top": 280.16,
+            "left": 12,
+            "w": 494,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          },
+          "afterStable": {
+            "top": 280.16,
+            "left": 12,
+            "w": 494,
+            "h": 115,
+            "imgComplete": true,
+            "imgNW": 580,
+            "imgNH": 260
+          },
+          "shiftTop": 0,
+          "shiftLeft": 0,
+          "maxFrameDeltaPx": 0,
+          "firstImageDoneAtMs": 1300.7
+        }
+      },
+      {
+        "name": "卡片 T4 照片返回前后位置不变 (fixed-r2-1024)",
+        "ok": true,
+        "detail": {
+          "born": {
+            "t": 153.4,
+            "rect": {
+              "top": 280.16,
+              "left": 518,
+              "w": 494,
+              "h": 115,
+              "imgComplete": null,
+              "imgNW": null,
+              "imgNH": null
+            }
+          },
+          "beforePhotos": {
+            "top": 280.16,
+            "left": 518,
+            "w": 494,
+            "h": 115,
+            "imgComplete": null,
+            "imgNW": null,
+            "imgNH": null
+          },
+          "afterStable": {
+            "top": 280.16,
+            "left": 518,
+            "w": 494,
+            "h": 115,
+            "imgComplete": true,
+            "imgNW": 420,
+            "imgNH": 280
+          },
+          "shiftTop": 0,
+          "shiftLeft": 0,
+          "maxFrameDeltaPx": 0,
+          "firstImageDoneAtMs": 1650.7
+        }
+      },
+      {
+        "name": "测试复位 T2->R2",
+        "ok": true,
+        "detail": "{\"ok\":true,\"message\":\"再售披露测试数据已复位为附件初始状态（T1/R7 T2/R2 T3/R4 T4/R1，无承认记录）\",\"items\":[{\"item_id\":\"T1\",\"current_rev\":\"R7\",\"conclusion\":\"盒盖旧痕\",\"note\":\"仓检 R7：盒盖表面有多处旧划痕与使用痕，铰链功能正常，盒体无开裂；照片为横向全景，可核对盒盖整体与边角。\",\"title\":\"再售退回件 T1 · 充电盒盒盖旧痕\",\"spec\":\"原耳机充电盒（曜石黑）· 横向实拍 460×340\",\"photo_url\":\"/api/resale/photos/T1.png\",\"photo_file\":\"T1.png\",\"natural_width\":460,\"natural_height\":340,\"tint\":\"#c87661\",\"price_fen\":19900,\"provenance\":{\"rma_id\":\"RMA-RS-T1\",\"order_id\":\"O-RS-T1\",\"order_line_id\":\"L-RS-T1\",\"unit_id\":\"U-RS-T1\",\"unit_no\":\"RS-T1-0001\",\"refund_id\":\"RF-RS-T1\",\"inspection_id\":\"WI-RS-T1\",\"sku_key\":\"RSKU-T1\",\"owner\":\"merchant\",\"source_status\":\"SETTLED_MERCHANT_OWNED\",\"inspected_at\":\"2026-10-19T10:30:00+08:00\",\"refund_status\":\"SUCCESS\",\"refund_amount_fen\":19900,\"settled\":true},\"versions\":[{\"rev\":\"R7\",\"conclusion\":\"盒盖旧痕\",\"note\":\"仓检 R7：盒盖表面有多处旧划痕与使用痕，铰链功能正常，盒体无开裂；照片为横向全景，可核对盒盖整体与边角。\",\"photo_url\":\"/api/resale/photos/T1.png\",\"photo_file\":\"T1.png\",\"natural_width\":460,\"natural_height\":340,\"inspection_id\":\"WI-RS-T1\",\"is_correction\":false,\"created_at\":\"2026-10-19T10:30:00+08:00\"}],\"my_acceptance\":null,\"my_latest_acceptance\":null,\"revision_stale\":false},{\"item_id\":\"T2\",\"current_rev\":\"R2\",\"conclusion\":\"底角磨损\",\"note\":\"仓检 R2：器物底角存在明显磨损与掉色，沿长条侧面可见磨损分布；边角无开裂、无缺块。请打开完整图按 220×520 原尺寸核对底角。\",\"title\":\"再售退回件 T2 · 底角磨损\",\"spec\":\"长条侧面照 · 原尺寸 220×520（狭长侧面）\",\"photo_url\":\"/api/resale/photos/T2.png\",\"photo_file\":\"T2.png\",\"natural_width\":220,\"natural_height\":520,\"tint\":\"#5296aa\",\"price_fen\":8900,\"provenance\":{\"rma_id\":\"RMA-RS-T2\",\"order_id\":\"O-RS-T2\",\"order_line_id\":\"L-RS-T2\",\"unit_id\":\"U-RS-T2\",\"unit_no\":\"RS-T2-0001\",\"refund_id\":\"RF-RS-T2\",\"inspection_id\":\"WI-RS-T2\",\"sku_key\":\"RSKU-T2\",\"owner\":\"merchant\",\"source_status\":\"SETTLED_MERCHANT_OWNED\",\"inspected_at\":\"2026-10-23T10:30:00+08:00\",\"refund_status\":\"SUCCESS\",\"refund_amount_fen\":8900,\"settled\":true},\"versions\":[{\"rev\":\"R2\",\"conclusion\":\"底角磨损\",\"note\":\"仓检 R2：器物底角存在明显磨损与掉色，沿长条侧面可见磨损分布；边角无开裂、无缺块。请打开完整图按 220×520 原尺寸核对底角。\",\"photo_url\":\"/api/resale/photos/T2.png\",\"photo_file\":\"T2.png\",\"natural_width\":220,\"natural_height\":520,\"inspection_id\":\"WI-RS-T2\",\"is_correction\":false,\"created_at\":\"2026-10-23T10:30:00+08:00\"}],\"my_acceptance\":null,\"my_latest_acceptance\":null,\"revision_stale\":false},{\"item_id\":\"T3\",\"current_rev\":\"R4\",\"conclusion\":\"吸盘缺一件\",\"note\":\"仓检 R4：套装应含 3 个吸盘，实物仅见 2 个，缺 1 件；其余主体完好。横向全景照可核对台面排布与缺口位置。\",\"title\":\"再售退回件 T3 · 吸盘缺一件\",\"spec\":\"横向全景 · 原尺寸 580×260\",\"photo_url\":\"/api/resale/photos/T3.png\",\"photo_file\":\"T3.png\",\"natural_width\":580,\"natural_height\":260,\"tint\":\"#739069\",\"price_fen\":12900,\"provenance\":{\"rma_id\":\"RMA-RS-T3\",\"order_id\":\"O-RS-T3\",\"order_line_id\":\"L-RS-T3\",\"unit_id\":\"U-RS-T3\",\"unit_no\":\"RS-T3-0001\",\"refund_id\":\"RF-RS-T3\",\"inspection_id\":\"WI-RS-T3\",\"sku_key\":\"RSKU-T3\",\"owner\":\"merchant\",\"source_status\":\"SETTLED_MERCHANT_OWNED\",\"inspected_at\":\"2026-11-10T10:30:00+08:00\",\"refund_status\":\"SUCCESS\",\"refund_amount_fen\":12900,\"settled\":true},\"versions\":[{\"rev\":\"R4\",\"conclusion\":\"吸盘缺一件\",\"note\":\"仓检 R4：套装应含 3 个吸盘，实物仅见 2 个，缺 1 件；其余主体完好。横向全景照可核对台面排布与缺口位置。\",\"photo_url\":\"/api/resale/photos/T3.png\",\"photo_file\":\"T3.png\",\"natural_width\":580,\"natural_height\":260,\"inspection_id\":\"WI-RS-T3\",\"is_correction\":false,\"created_at\":\"2026-11-10T10:30:00+08:00\"}],\"my_acceptance\":null,\"my_latest_acceptance\":null,\"revision_stale\":false},{\"item_id\":\"T4\",\"current_rev\":\"R1\",\"conclusion\":\"外壳完好\",\"note\":\"仓检 R1：外壳完整，无划痕、无变形，按键与接口正常；照片为横向实拍，边角在完整图中可逐项核对。\",\"title\":\"再售退回件 T4 · 外壳完好\",\"spec\":\"横向实拍 · 原尺寸 420×280\",\"photo_url\":\"/api/resale/photos/T4.png\",\"photo_file\":\"T4.png\",\"natural_width\":420,\"natural_height\":280,\"tint\":\"#b090b9\",\"price_fen\":15900,\"provenance\":{\"rma_id\":\"RMA-RS-T4\",\"order_id\":\"O-RS-T4\",\"order_line_id\":\"L-RS-T4\",\"unit_id\":\"U-RS-T4\",\"unit_no\":\"RS-T4-0001\",\"refund_id\":\"RF-RS-T4\",\"inspection_id\":\"WI-RS-T4\",\"sku_key\":\"RSKU-T4\",\"owner\":\"merchant\",\"source_status\":\"SETTLED_MERCHANT_OWNED\",\"inspected_at\":\"2026-11-28T10:30:00+08:00\",\"refund_status\":\"SUCCESS\",\"refund_amount_fen\":15900,\"settled\":true},\"versions\":[{\"rev\":\"R1\",\"conclusion\":\"外壳完好\",\"note\":\"仓检 R1：外壳完整，无划痕、无变形，按键与接口正常；照片为横向实拍，边角在完整图中可逐项核对。\",\"photo_url\":\"/api/resale/photos/T4.png\",\"photo_file\":\"T4.png\",\"natural_width\":420,\"natural_height\":280,\"inspection_id\":\"WI-RS-T4\",\"is_correction\":false,\"created_at\":\"2026-11-28T10:30:00+08:00\"}],\"my_acceptance\":null,\"my_latest_acceptance\":null,\"revision_stale\":false}]}"
+      },
+      {
+        "name": "lin 登录",
+        "ok": true,
+        "detail": "200"
+      },
+      {
+        "name": "初始 T2 版次 R2",
+        "ok": true,
+        "detail": "{\"rev\":\"R2\",\"state\":\"listed\",\"text\":\"T2 R2 待确认 底角磨损 原订单 O-RS-T2 · 退款 RF-RS-T2 已结清 · 仓检 WI-RS-T2 查看完整图 确认披露 · R2 220×520\"}"
+      },
+      {
+        "name": "R2 确认后卡片为已承认当前版",
+        "ok": true,
+        "detail": "T2 R2 已承认当前版 底角磨损 原订单 O-RS-T2 · 退款 RF-RS-T2 已结清 · 仓检 WI-RS-T2 查看完整图 ✓ 已确认 R2 220×520"
+      },
+      {
+        "name": "服务端记录 T2/R2 承认快照（含原订单/退款/仓检来源）",
+        "ok": true,
+        "detail": "{\"item\":\"T2\",\"rev\":\"R2\",\"order\":\"O-RS-T2\",\"refund\":\"RF-RS-T2\",\"inspection\":\"WI-RS-T2\",\"conclusion\":\"底角磨损\"}"
+      },
+      {
+        "name": "window.correctDisclosure(T2,R3) 返回新参考版次",
+        "ok": true,
+        "detail": "{\"ok\":true,\"item_id\":\"T2\",\"current_rev\":\"R3\",\"version\":{\"id\":30,\"item_id\":\"T2\",\"rev\":\"R3\",\"conclusion\":\"底角磨损 · R3 更正复核\",\"inspection_note\":\"仓检 R3 更正消息到达：仓管重新调取 T2 长条侧面照复核，底角磨损范围与 R2 记录一致，边角无开裂、无缺块，结论维持『底角磨损』；检查版次由 R2 升至 R3。买家此前对 T2/R2 的确认按旧版留存，需按 R3 重新确认；R2 已承认披露仍可按原件与 R2 版本回看。\",\"photo_file\":\"T2.png\",\"natural_width\":220,\"natural_height\":520,\"inspection_id\":\"WI-RS-T2\",\"actor_id\":\"test-hook:test-hook\",\"is_correction\":1,\"created_at\":\"2026-12-08T23:50:56+08:00\"},\"item\":{\"item_id\":\"T2\",\"current_rev\":\"R3\",\"conclusion\":\"底角磨损 · R3 更正复核\",\"note\":\"仓检 R3 更正消息到达：仓管重新调取 T2 长条侧面照复核，底角磨损范围与 R2 记录一致，边角无开裂、无缺块，结论维持『底角磨损』；检查版次由 R2 升至 R3。买家此前对 T2/R2 的确认按旧版留存，需按 R3 重新确认；R2 已承认披露仍可按原件与 R2 版本回看。\",\"title\":\"再售退回件 T2 · 底角磨损\",\"spec\":\"长条侧面照 · 原尺寸 220×520（狭长侧面）\",\"photo_url\":\"/api/resale/photos/T2.png\",\"photo_file\":\"T2.png\",\"natural_width\":220,\"natural_height\":520,\"tint\":\"#5296aa\",\"price_fen\":8900,\"provenance\":{\"rma_id\":\"RMA-RS-T2\",\"order_id\":\"O-RS-T2\",\"order_line_id\":\"L-RS-T2\",\"unit_id\":\"U-RS-T2\",\"unit_no\":\"RS-T2-0001\",\"refund_id\":\"RF-RS-T2\",\"inspection_id\":\"WI-RS-T2\",\"sku_key\":\"RSKU-T2\",\"owner\":\"merchant\",\"source_status\":\"SETTLED_MERCHANT_OWNED\",\"inspected_at\":\"2026-10-23T10:30:00+08:00\",\"refund_status\":\"SUCCESS\",\"refund_amount_fen\":8900,\"settled\":true},\"versions\":[{\"rev\":\"R2\",\"conclusion\":\"底角磨损\",\"note\":\"仓检 R2：器物底角存在明显磨损与掉色，沿长条侧面可见磨损分布；边角无开裂、无缺块。请打开完整图按 220×520 原尺寸核对底角。\",\"photo_url\":\"/api/resale/photos/T2.png\",\"photo_file\":\"T2.png\",\"natural_width\":220,\"natural_height\":520,\"inspection_id\":\"WI-RS-T2\",\"is_correction\":false,\"created_at\":\"2026-10-23T10:30:00+08:00\"},{\"rev\":\"R3\",\"conclusion\":\"底角磨损 · R3 更正复核\",\"note\":\"仓检 R3 更正消息到达：仓管重新调取 T2 长条侧面照复核，底角磨损范围与 R2 记录一致，边角无开裂、无缺块，结论维持『底角磨损』；检查版次由 R2 升至 R3。买家此前对 T2/R2 的确认按旧版留存，需按 R3 重新确认；R2 已承认披露仍可按原件与 R2 版本回看。\",\"photo_url\":\"/api/resale/photos/T2.png\",\"photo_file\":\"T2.png\",\"natural_width\":220,\"natural_height\":520,\"inspection_id\":\"WI-RS-T2\",\"is_correction\":true,\"created_at\":\"2026-12-08T23:50:56+08:00\"}],\"my_acceptance\":null,\"my_latest_acceptance\":null,\"revision_stale\":false}}"
+      },
+      {
+        "name": "R3 到达后 T2 卡片回到“需重新确认”",
+        "ok": true,
+        "detail": "{\"rev\":\"R3\",\"state\":\"stale\",\"text\":\"T2 R3 版次已更正·需重认 底角磨损 · R3 更正复核 原订单 O-RS-T2 · 退款 RF-RS-T2 已结清 · 仓检 WI-RS-T2 查看完整图 重新确认 · R3 220×520\"}"
+      },
+      {
+        "name": "页面出现版次更正/重新确认提示",
+        "ok": true,
+        "detail": "仓检版次更正：T2 已由 R2 更新为 R3。此前的确认已失效，请按新版次重新确认；已承认的旧版披露仍按原件与原版本在「回看已确认披露」中留存可查。"
+      },
+      {
+        "name": "服务端拒绝旧版 R2 确认（VERSION_CHANGED）",
+        "ok": true,
+        "detail": "{\"status\":409,\"code\":\"VERSION_CHANGED\",\"detail\":\"T2 仓检版次已由 R2 更新为 R3：原确认失效，请按新版次重新确认；旧版 R2 的承认记录仍可在归档中按原件版本回看。\"}"
+      },
+      {
+        "name": "按 R3 重新确认成功",
+        "ok": true,
+        "detail": "{\"rev\":\"R3\",\"state\":\"accepted-current\",\"text\":\"T2 R3 已承认当前版 底角磨损 · R3 更正复核 原订单 O-RS-T2 · 退款 RF-RS-T2 已结清 · 仓检 WI-RS-T2 查看完整图 ✓ 已确认 R3 220×520\"}"
+      },
+      {
+        "name": "归档同时保留 T2/R2 旧承认与 T2/R3 新承认",
+        "ok": true,
+        "detail": "[{\"rev\":\"R3\",\"accepted_at\":\"2026-12-08T23:50:57+08:00\"},{\"rev\":\"R2\",\"accepted_at\":\"2026-12-08T23:50:55+08:00\"}]"
+      },
+      {
+        "name": "归档面板列出 T2·R2 与 T2·R3",
+        "ok": true,
+        "detail": "已承认披露 · 按原件与版次回看 收起 T2 R3 底角磨损 · R3 更正复核 买家 买家小周 原订单 O-RS-T2 · 退款 RF-RS-T2 已结清 · 仓检 WI-RS-T2 · 承认于 2026-12-08 23:50 · 原图 220×520 按此版本回看完整图 T2 R2 底角磨损 买家 买家小周 原订单 O-RS-T2 · 退款 RF-RS-T2 已结清 · 仓检 WI-RS-T2 · 承认于 2026-12-08 23:50 · 原图 220×520 按此版本回看完整图"
+      },
+      {
+        "name": "按 T2/R2 原件版本回看：完整图仍为 220×520、结论快照为“底角磨损”、版次 R2",
+        "ok": true,
+        "detail": "{\"nat\":\"220x520\",\"rendered\":\"220x520\",\"title\":\"T2 · 已承认披露回看（R2 快照）\",\"rev\":\"检查版次 R2\",\"conclusion\":\"检查结论底角磨损\",\"note\":\"仓检 R2：器物底角存在明显磨损与掉色，沿长条侧面可见磨损分布；边角无开裂、无缺块。请打开完整图按 220×520 原尺寸核对底角。\"}"
+      },
+      {
+        "name": "按 T2/R3 更正版回看：显示 R3 仓检说明",
+        "ok": true,
+        "detail": "{\"rev\":\"检查版次 R3\",\"note\":\"仓检 R3 更正消息到达：仓管重新调取 T2 长条侧面照复核，底角磨损范围与 R2 记录一致，边角无开裂、无缺块，结论维持『底角磨损』；检查版次由 R2 升至 R3。买家此前对 T2/R2 的确认按旧版留存，需按 R3 重新确认；R2 已承认披露仍可按原件与 R2 版本回看。\",\"nat\":\"220x520\"}"
+      },
+      {
+        "name": "更正版次后 CLS fixed-r3-390 <= 0.08",
+        "ok": true,
+        "detail": {
+          "cls": 0.000044
+        }
+      },
+      {
+        "name": "更正版次后 CLS fixed-r3-1024 <= 0.08",
+        "ok": true,
+        "detail": {
+          "cls": 0.000013
+        }
+      }
+    ],
+    "linAcceptances": [
+      {
+        "id": 4,
+        "item_id": "T2",
+        "rev": "R3",
+        "identity_key": "u_buyer",
+        "identity_kind": "user",
+        "buyer_name": "买家小周",
+        "conclusion_snapshot": "底角磨损 · R3 更正复核",
+        "note_snapshot": "仓检 R3 更正消息到达：仓管重新调取 T2 长条侧面照复核，底角磨损范围与 R2 记录一致，边角无开裂、无缺块，结论维持『底角磨损』；检查版次由 R2 升至 R3。买家此前对 T2/R2 的确认按旧版留存，需按 R3 重新确认；R2 已承认披露仍可按原件与 R2 版本回看。",
+        "photo_file": "T2.png",
+        "natural_width": 220,
+        "natural_height": 520,
+        "order_id": "O-RS-T2",
+        "refund_id": "RF-RS-T2",
+        "inspection_id": "WI-RS-T2",
+        "accepted_at": "2026-12-08T23:50:57+08:00",
+        "photo_url": "/api/resale/photos/T2.png"
+      },
+      {
+        "id": 3,
+        "item_id": "T2",
+        "rev": "R2",
+        "identity_key": "u_buyer",
+        "identity_kind": "user",
+        "buyer_name": "买家小周",
+        "conclusion_snapshot": "底角磨损",
+        "note_snapshot": "仓检 R2：器物底角存在明显磨损与掉色，沿长条侧面可见磨损分布；边角无开裂、无缺块。请打开完整图按 220×520 原尺寸核对底角。",
+        "photo_file": "T2.png",
+        "natural_width": 220,
+        "natural_height": 520,
+        "order_id": "O-RS-T2",
+        "refund_id": "RF-RS-T2",
+        "inspection_id": "WI-RS-T2",
+        "accepted_at": "2026-12-08T23:50:55+08:00",
+        "photo_url": "/api/resale/photos/T2.png"
+      }
+    ]
+  },
+  "resetAfterFlow": true,
+  "allPassed": true
+}

@@ -29,6 +29,21 @@ export function clearAuth() {
   localStorage.removeItem(USER_KEY)
 }
 
+// 再售披露页允许游客浏览/确认：为每个浏览器生成稳定的游客身份，
+// 使「未登录买家」的承认与归档在同一浏览器内可回看（登录后则记在用户身份下）。
+const GUEST_KEY = 'resale_guest_id'
+export function getGuestId(): string {
+  let g = localStorage.getItem(GUEST_KEY)
+  if (!g) {
+    const rand = typeof crypto !== 'undefined' && 'randomUUID' in crypto
+      ? crypto.randomUUID()
+      : `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`
+    g = `g-${rand}`
+    localStorage.setItem(GUEST_KEY, g)
+  }
+  return g
+}
+
 export class ApiError extends Error {
   status: number
   code?: string
@@ -42,7 +57,7 @@ export class ApiError extends Error {
 }
 
 async function request<T = any>(method: string, path: string, body?: any): Promise<T> {
-  const headers: Record<string, string> = { 'Content-Type': 'application/json' }
+  const headers: Record<string, string> = { 'Content-Type': 'application/json', 'X-Resale-Guest': getGuestId() }
   const token = getToken()
   if (token) headers.Authorization = `Bearer ${token}`
   const resp = await fetch(`/api${path}`, {
@@ -116,6 +131,85 @@ export const api = {
   runAll: () => api.post<any>('/drill/run-all'),
   drillRuns: () => api.get<any[]>('/drill/runs'),
   whatifB: () => api.get<any>('/drill/whatif/protocol-b'),
+  // 再售披露（169-4）
+  resaleItems: () => api.get<{ items: ResaleItem[]; identity: string }>('/resale/items'),
+  resaleAccept: (itemId: string, rev: string) =>
+    api.post<{ ok: boolean; acceptance: ResaleAcceptance; item: ResaleItem }>(`/resale/items/${itemId}/accept`, { rev }),
+  resaleAcceptances: () => api.get<{ acceptances: ResaleAcceptance[] }>('/resale/acceptances'),
+  resaleCorrect: (itemId: string, rev: string, note?: string) =>
+    api.post<any>('/resale/test/correct', { item_id: itemId, rev, note }),
+  resaleReset: () => api.post<any>('/resale/test/reset'),
+}
+
+// ------------------------------------------------------------ 再售披露类型（169-4）
+
+export interface ResaleProvenance {
+  rma_id: string
+  order_id: string
+  order_line_id: string
+  unit_id: string
+  unit_no: string
+  refund_id: string
+  inspection_id: string
+  sku_key: string
+  owner: string
+  source_status: string
+  inspected_at: string
+  refund_status: string
+  refund_amount_fen: number
+  settled: boolean
+}
+
+export interface ResaleVersion {
+  rev: string
+  conclusion: string
+  note: string
+  photo_url: string
+  photo_file: string
+  natural_width: number
+  natural_height: number
+  inspection_id: string
+  is_correction: boolean
+  created_at: string
+}
+
+export interface ResaleItem {
+  item_id: string
+  current_rev: string
+  conclusion: string
+  note: string
+  title: string
+  spec: string
+  photo_url: string
+  photo_file: string
+  natural_width: number
+  natural_height: number
+  tint: string
+  price_fen: number
+  provenance: ResaleProvenance
+  versions: ResaleVersion[]
+  my_acceptance: { rev: string; accepted_at: string; buyer_name?: string | null } | null
+  my_latest_acceptance: { rev: string; accepted_at: string; buyer_name?: string | null } | null
+  revision_stale: boolean
+}
+
+export interface ResaleAcceptance {
+  id: number
+  item_id: string
+  rev: string
+  identity_key: string
+  identity_kind: string
+  buyer_name: string | null
+  conclusion_snapshot: string
+  note_snapshot: string | null
+  photo_file: string
+  natural_width: number
+  natural_height: number
+  order_id: string
+  refund_id: string
+  inspection_id: string
+  accepted_at: string
+  photo_url: string
 }
 
 // ------------------------------------------------------------ 格式化

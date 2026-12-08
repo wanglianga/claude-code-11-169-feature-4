@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { useNavigate } from 'react-router-dom'
+import { Link, useNavigate } from 'react-router-dom'
 import { api } from '../api'
 import { homePathForRole, useAuth } from '../auth'
 import { ToastProvider } from '../components/ui'
@@ -67,6 +67,9 @@ export default function Login() {
           </div>
           <p className="tiny mt-12" style={{ textAlign: 'center' }}>
             首次使用建议：管理员登录后到「演练中心」一键运行全部剧本；或用 lin 体验顾客申请流程。
+          </p>
+          <p className="tiny" style={{ textAlign: 'center', marginTop: 8 }}>
+            <Link to="/resale">退回件再售披露页（免登录浏览 T1–T4 仓检结论与完整图）→</Link>
           </p>
         </div>
       </div>

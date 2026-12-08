@@ -2,22 +2,25 @@
 from __future__ import annotations
 
 import os
+import time
 from pathlib import Path
 
-from fastapi import FastAPI
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 
-from . import db
+from . import db, resale_data
 from .routers.api import router
+from .routers.resale import router as resale_router
 
 FRONTEND_DIST = Path(os.environ.get("FRONTEND_DIST", str(db.PROJECT_ROOT / "frontend" / "dist")))
 
 app = FastAPI(
     title="网店售后退换货演练平台 API",
-    description="React + TypeScript + FastAPI + SQLite；库存承诺协议 APPROVE_RESERVE_V1（客服批准即预留）。",
-    version="1.0.0",
+    description="React + TypeScript + FastAPI + SQLite；库存承诺协议 APPROVE_RESERVE_V1（客服批准即预留）。"
+                "另含退回件再售披露（/api/resale，题目 169-4）。",
+    version="1.1.0",
 )
 
 app.add_middleware(
@@ -29,6 +32,26 @@ app.add_middleware(
 )
 
 app.include_router(router)
+app.include_router(resale_router)
+
+
+@app.get("/photo/{item_id}.png")
+def fixture_photo_alias(item_id: str):
+    """附件复现契约的图片别名（/photo/T1.png …）：同样按给定延迟返回原始 PNG。
+
+    披露页自身使用 /api/resale/photos/{id}.png；此别名供与附件冻结产物相同的
+    浏览器脚本/核对方式直接访问同一套图片。
+    """
+    try:
+        path = resale_data.photo_path(item_id)
+        delay = resale_data.photo_delay_ms(item_id)
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=404, detail="照片不存在") from exc
+    if delay:
+        time.sleep(delay / 1000.0)
+    return FileResponse(str(path), media_type="image/png",
+                        headers={"Cache-Control": "no-store",
+                                 "X-Photo-Natural": f"{resale_data.BY_ID[item_id]['width']}x{resale_data.BY_ID[item_id]['height']}"})
 
 
 @app.on_event("startup")

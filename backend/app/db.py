@@ -54,7 +54,8 @@ CREATE TABLE IF NOT EXISTS products (
     stock_on_hand INTEGER NOT NULL DEFAULT 0,   -- 可售新件在库（含已预留部分）
     stock_reserved INTEGER NOT NULL DEFAULT 0,   -- 已形成承诺的换货替换预留（未出库）
     stock_quarantine INTEGER NOT NULL DEFAULT 0,  -- 退回合格件隔离保管桶（不可直接售）
-    run_id TEXT DEFAULT 'seed'
+    run_id TEXT DEFAULT 'seed',
+    kind TEXT NOT NULL DEFAULT 'NEW'             -- NEW=全新商品（商城）；RESALE=已结清归商家的退回件再售
 );
 
 CREATE TABLE IF NOT EXISTS orders (
@@ -308,6 +309,75 @@ CREATE TABLE IF NOT EXISTS drill_runs (
     summary TEXT
 );
 
+-- 再售披露（题目 169-4）：每件 Tn 是「原售后已结清且归商家」的退回件，
+-- 行内保留原订单 / 退款 / 仓检来源指针；卡片以 件号(item_id)+检查版次(rev) 识别。
+CREATE TABLE IF NOT EXISTS resale_items (
+    item_id TEXT PRIMARY KEY,                 -- 件号 T1..T4
+    rma_id TEXT NOT NULL,                     -- 来源退货退款售后单（COMPLETED 已结清）
+    order_id TEXT NOT NULL,                   -- 原订单
+    order_line_id TEXT NOT NULL,
+    unit_id TEXT NOT NULL,
+    refund_id TEXT NOT NULL,                  -- 已结清退款号
+    inspection_id TEXT NOT NULL,              -- 仓检来源记录号
+    sku_key TEXT NOT NULL,
+    product_title TEXT NOT NULL,
+    spec_name TEXT NOT NULL,
+    unit_no TEXT NOT NULL,
+    owner TEXT NOT NULL DEFAULT 'merchant',   -- 退款结清后退回件归商家
+    source_status TEXT NOT NULL DEFAULT 'SETTLED_MERCHANT_OWNED',
+    current_rev TEXT NOT NULL,                -- 服务参考的当前仓检版次
+    conclusion TEXT NOT NULL,                 -- 当前版次检查结论（列表先展示）
+    inspection_note TEXT,                     -- 当前版次仓检说明
+    photo_file TEXT NOT NULL,                 -- 照片文件名（resale_assets/photos）
+    natural_width INTEGER NOT NULL,           -- 照片原始像素宽（布局预留与原尺寸核对）
+    natural_height INTEGER NOT NULL,
+    price_fen INTEGER NOT NULL,
+    inspected_at TEXT NOT NULL,
+    created_at TEXT NOT NULL,
+    updated_at TEXT NOT NULL
+);
+
+-- 仓检版次历史（R2/R3…）：更正只追加新版本，不覆写旧版；已承认披露按 (件号,版次) 快照回看
+CREATE TABLE IF NOT EXISTS resale_versions (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    item_id TEXT NOT NULL,
+    rev TEXT NOT NULL,
+    conclusion TEXT NOT NULL,
+    inspection_note TEXT,
+    photo_file TEXT NOT NULL,
+    natural_width INTEGER NOT NULL,
+    natural_height INTEGER NOT NULL,
+    inspection_id TEXT NOT NULL,
+    actor_id TEXT,
+    is_correction INTEGER NOT NULL DEFAULT 0, -- 1=仓检更正消息产生的新版次（如 T2 R3）
+    created_at TEXT NOT NULL,
+    UNIQUE(item_id, rev)
+);
+
+-- 买家对某件某版次的披露承认（不可变快照）；同一买家同件同版次幂等唯一
+CREATE TABLE IF NOT EXISTS resale_acceptances (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    item_id TEXT NOT NULL,
+    rev TEXT NOT NULL,
+    identity_key TEXT NOT NULL,              -- u_xxx（登录买家）或 guest:<浏览器ID>
+    identity_kind TEXT NOT NULL,              -- user | guest
+    buyer_name TEXT,
+    conclusion_snapshot TEXT NOT NULL,
+    note_snapshot TEXT,
+    photo_file TEXT NOT NULL,
+    natural_width INTEGER NOT NULL,
+    natural_height INTEGER NOT NULL,
+    order_id TEXT NOT NULL,
+    refund_id TEXT NOT NULL,
+    inspection_id TEXT NOT NULL,
+    accepted_at TEXT NOT NULL,
+    UNIQUE(item_id, rev, identity_key)
+);
+
+CREATE INDEX IF NOT EXISTS idx_resale_versions_item ON resale_versions(item_id);
+CREATE INDEX IF NOT EXISTS idx_resale_accept_identity ON resale_acceptances(identity_key);
+CREATE INDEX IF NOT EXISTS idx_resale_accept_item ON resale_acceptances(item_id, rev);
+
 CREATE INDEX IF NOT EXISTS idx_rma_items_rma ON rma_items(rma_id);
 CREATE INDEX IF NOT EXISTS idx_rma_items_unit ON rma_items(unit_id);
 CREATE INDEX IF NOT EXISTS idx_events_rma ON rma_events(rma_id);
@@ -347,6 +417,10 @@ def init_db() -> None:
     c = connect()
     try:
         c.executescript(SCHEMA)
+        # 轻量迁移：旧库的 products 可能没有 kind 列（新库 SCHEMA 已含）
+        cols = {r[1] for r in c.execute("PRAGMA table_info(products)").fetchall()}
+        if "kind" not in cols:
+            c.execute("ALTER TABLE products ADD COLUMN kind TEXT NOT NULL DEFAULT 'NEW'")
         c.commit()
         if c.execute("SELECT COUNT(*) AS n FROM users").fetchone()["n"] == 0:
             seed(c)
@@ -386,6 +460,7 @@ def seed(c: sqlite3.Connection) -> None:
         ("u_qian", "fin01", pw, "钱进", "finance", "财务：退款"),
         ("u_zhao", "dp01", pw, "赵发", "dispatch", "补发岗：真实发货"),
         ("u_admin", "admin", pw, "管理员", "admin", "演练管理 / 重置"),
+        ("u_buyer", "buyer", pw, "买家小周", "customer", "再售披露页买家：手机/柜台浏览退回件再售披露并确认"),
     ]
     c.executemany("INSERT INTO users(id,username,password_hash,name,role,note) VALUES(?,?,?,?,?,?)", users)
 
@@ -457,6 +532,11 @@ def seed(c: sqlite3.Connection) -> None:
         "O-SEED-005", "u_he", "PAY-SEED-005", iso_days_ago(8, 9), iso_days_ago(8, 9), iso_days_ago(5, 16), None,
         [("L-SEED-005", "P-MC-M2-BLK", 12900, 1, "M2BLK")],
     )
+
+    # 再售披露（169-4）：四件「已结清且归商家」退回件的原订单/退款/仓检来源链，
+    # 以及披露目录与初始检查版次（T1/R7、T2/R2、T3/R4、T4/R1）。
+    from .resale_seed import seed_resale
+    seed_resale(c)
 
 
 def row_to_dict(r: sqlite3.Row | None) -> dict[str, Any] | None:

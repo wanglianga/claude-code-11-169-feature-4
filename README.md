@@ -63,7 +63,8 @@
 | 退款及未完事项 | `/finance`、`/pending` | 退款发起/回执丢失按号查询/幂等；资金调整审批付款；九类待办聚合 |
 | 我的售后与详情 | `/my-rmas`、`/rma/:id` | 时间线、预留状态、运单、退款、按角色开放的全部操作 |
 | 演练中心 | `/drill` | 10 个可重复运行的剧本，含轨迹与逐项断言 |
-| 登录 | `/login` | 8 个测试账号一键填充登录 |
+| 登录 | `/login` | 9 个测试账号一键填充登录 |
+| **退回件再售披露（169-4）** | **`/resale`**（未登录冷开 `/` 自动落地此页） | T1–T4 四件「已结清且归商家」退回件：检查结论/操作入口优先、图片预留固有尺寸使两视口 CLS≤0.08、完整图按原像素（T2=220×520）缩放核对、卡片按件号+版次识别、`correctDisclosure('T2','R3')` 更正后旧确认退回重认、已承认披露按原件版本归档回看；免登录可浏览（游客身份） |
 
 每个售后单详情页（`/rma/:id`，组件 `src/components/RmaPanel.tsx`）按登录角色内联开放
 补证、批准、交寄、到场、验收、复核、撤销、等待/改退款选择、退款发起与查询、调整申请、
@@ -195,6 +196,7 @@ cd /workspace/169/frontend && /opt/node-22/bin/npm run dev
 | `wh02` | 李复核 | 仓管 | **仓检争议非原经办复核**（wh01 不能自审，后端 403） |
 | `fin01` | 钱进 | 财务 | 退款发起 / 按原退款号查询 / 调整付款 |
 | `dp01` | 赵发 | 补发岗 | 替换件真实出库发货、模拟妥投 |
+| `buyer` | 买家小周 | 顾客 | **169-4 再售披露页买家**：对 T1–T4 按仓检版次确认、R2→R3 更正后重新确认与按版本归档回看（披露页免登录也可以游客身份操作） |
 | `admin` | 管理员 | admin | 全部权限（仍受职责分离业务校验约束）、补货、重置、运行演练 |
 
 建议体验路径：`admin` 登录 → 演练中心「一键运行全部剧本」查看 10 个剧本轨迹与断言；
@@ -262,3 +264,78 @@ cd /workspace/169/frontend && /opt/node-22/bin/npm run dev
 - 财务/调整：`GET /api/finance/refunds`、`POST /api/finance/refunds/{id}/submit|query`、`GET/POST /api/adjustments`、`POST /api/adjustments/{id}/review|execute`
 - 运营：`GET /api/ops/inventory|ledger|waitlist|reconcile`、`POST /api/ops/restock|inventory-adjustments`、`GET /api/workbench`、`POST /api/admin/reset`
 - 演练：`GET /api/drill/scenarios|runs|whatif/protocol-b`、`POST /api/drill/run/{key}|run-all`
+- 再售披露（169-4）：`GET /api/resale/items`、`GET /api/resale/acceptances`、`POST /api/resale/items/{id}/accept`、`POST /api/resale/items/{id}/revise`、`POST /api/resale/test/correct`、`POST /api/resale/test/reset`、`GET /api/resale/photos/{id}.png`（兼容别名 `/photo/{id}.png`）
+
+---
+
+## 9. 退回件再售披露页（题目 169-4 迭代，本次修复）
+
+### 9.1 业务与数据口径
+
+- 页面路由 **`/resale`**（`frontend/src/pages/Resale.tsx`），公开可浏览；未登录冷开根路径 `/`
+  会自动落地该页；登录页与顶部导航「再售披露」均有入口。容器启动后直接访问
+  <http://localhost:8000/resale>（或 <http://localhost:8000/>）。
+- 只收录原售后中**已结清（退款 SUCCESS 到原付款人）且退款后归商家**的四件退回件
+  T1–T4（附件四样品：T1/R7 盒盖旧痕 460×340、**T2/R2 底角磨损 220×520 狭长侧面**、
+  T3/R4 吸盘缺一件 580×260 横向全景、T4/R1 外壳完好 420×280）。每件在核心表中都有完整来源链：
+  专属再售 SKU（`products.kind='RESALE'`）→ 原订单 `O-RS-Tn` → 退货退款单 `RMA-RS-Tn`（COMPLETED、
+  逐件仓检 PASSED）→ 退件运单/事件时间线 → 退款 `RF-RS-Tn`（SUCCESS + 钱账）→
+  `ADJ-RS-Tn` RESHELF 已执行（隔离桶→可售）；来源号在卡片、灯箱与归档中可见。
+- 卡片以 **件号 + 检查版次** 识别。买家只能确认服务端当前版次；`correctDisclosure('T2','R3')`
+  （页面暴露为 `window.correctDisclosure`，后端 `POST /api/resale/test/correct`）模拟仓检更正后，
+  T2 卡片回到「版次已更正·需重认」，旧版 R2 确认经服务端 409 `VERSION_CHANGED` 拦截；
+  R2/R3 承认均以不可变快照存入 `resale_acceptances`，在「回看已确认披露」中按
+  **原件 + 版本**打开对应完整图与结论。测试账号 `buyer / demo123`；游客以浏览器稳定 ID 操作。
+
+### 9.2 布局稳定与原尺寸完整图（修复要点）
+
+- 根因（附件冻结产物 `dist/browse-*.js`）：`configure=(img,w,h)=>{}` 为空，图片未预留尺寸，
+  晚到照片按固有比例撑高卡片，把位于图片下方的结论与按钮推走。
+- 修复：列表照片使用**与固有比例无关的固定预留盒**（72/88px，`object-fit:contain`，
+  `<img>` 带原始 width/height），文字行与骨架同高，卡片恒定 115px；信息顺序为
+  件号/版次/状态 → 检查结论 → 来源 → 「查看完整图 / 确认披露」入口。
+  不删除商品、不隐藏图片、不延迟按钮。
+- 完整图灯箱（原生 `<dialog id="detail">`）按原始像素 1:1 渲染（T2 实测渲染 220×520），
+  支持 50%–400% 缩放、原尺寸复位、放大后拖拽/滚动核对边角。
+- 照片默认按附件 `lab.json` 的同机延迟提供（T1 400 / T2 700 / T3 1000 / T4 1300ms，
+  `Cache-Control: no-store`）；可用环境变量 `RESALE_PHOTO_DELAY=0` 关闭或
+  `RESALE_PHOTO_DELAY_MS='{"T2":0}'` 覆盖。
+
+### 9.3 验证方式与实际结论（2026-12-08 本工作区真实执行）
+
+完整实机轨迹、数字与截图见 **[`verify/VERIFICATION.md`](verify/VERIFICATION.md)**，
+机器可读结果 `verify/output/report.json`、日志 `verify/output/run-all.log`、截图 `verify/output/shots/`。
+
+- 实机工具：`verify/resale_verify.cjs`（Playwright 1.65 + 镜像 Chromium 131 headless_shell），
+  在文档起点注入 LayoutShift 观察器，仅统计 `hadRecentInput=false` 累计值；50ms 采样四卡矩形轨迹。
+  运行（本批次工作区为 `/workspace/169-feature-4`，即第 4 节命令中的 `/workspace/169`）：
+
+  ```bash
+  # 先按第 4 节方式构建前端并启动 backend（uvicorn :8000，自动托管 frontend/dist）
+  cd /workspace/169-feature-4
+  NODE_PATH=/opt/node-22/lib/node_modules /opt/node-22/bin/node verify/resale_verify.cjs all \
+    --app http://127.0.0.1:8000 \
+    --baseline http://127.0.0.1:<lab.py 端口> --out verify/output
+  NODE_PATH=/opt/node-22/lib/node_modules /opt/node-22/bin/node verify/root_entry_check.cjs http://127.0.0.1:8000
+  ```
+
+  基线对照可用附件：`cd /tmp/fixture && /opt/python-3.12/bin/python3 lab.py dist`。
+- **实际结果（36/36 断言通过，探针退出码 0）**：
+
+  | 场景 | 390×844 CLS | 1024×844 CLS | 首屏可操作件数 | 四卡照片前后位移 | T2 灯箱 |
+  | --- | --- | --- | --- | --- | --- |
+  | 附件冻结基线（缺陷复现） | 0.16832（4 次偏移） | 0.225719（2 次） | 4/4（但被推位，T4 底 759）/ **1/4** | 窄屏 T3/T4 +378px；宽屏 T3/T4 +1127px、T2 按钮到 y1268 | 恰好 220×520 但无缩放 |
+  | 修复后 R2 冷开 | **0.000044** | **0.000013** | **4/4、4/4** | 全部 **0px**，卡高恒 115 | **220×520 原尺寸**，放大 ×1.25→275×650 |
+  | R3 更正后冷开复验 | **0.000044** | **0.000013** | 4/4、4/4 | 全部 0px | 归档 R2/R3 均 220×520 |
+
+  两视口 CLS 均远低于 **0.08** 阈值；照片未返回时记录的四卡位置与回来稳定后逐像素一致；
+  原件入口 `button[data-check="T2"]` 实际打开 T2 的 **220×520** 完整图（自然尺寸=渲染尺寸，
+  字节 SHA-256 与附件一致）。
+- 版次流程（buyer 登录）实测：R2 确认 → 服务端留存 T2/R2 快照（含 O-RS-T2/RF-RS-T2/WI-RS-T2）
+  → `correctDisclosure('T2','R3')` → 卡片转「需重新确认」+ 横幅 → 旧 R2 确认被 409
+  `VERSION_CHANGED` 拒绝 → R3 重新确认成功 → 归档同时保留 R2/R3 → R2 归档灯箱显示
+  「检查结论 底角磨损 / 版次 R2 / 220×520」，R3 灯箱显示更正说明。页面稳定与披露有效同时成立。
+- 回归：`pytest tests/` → **18 passed**（原 13 + 新增 `tests/test_resale.py` 5）；
+  `scripts/verify_e2e.py` → **VERIFY_OK**（含全局对账）；`tsc --noEmit` 与 `vite build` 通过。
+- 部署：`docker compose up --build` 一键启动（容器内无 docker CLI 的验证环境未实际构建镜像，
+  已用同一 Python/Node 运行时的本机等价方式完成上述全部验证；新照片随 `backend/app` 进入镜像）。
